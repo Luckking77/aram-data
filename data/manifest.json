@@ -2,10 +2,10 @@
   "schema": 1,
   "source": "101.qq.com",
   "region": "CN",
-  "date": "20261206",
+  "date": "20261207",
   "count": 173,
-  "sha256": "416ae473ff182c40069087c88b83437bdcd0b299a201df3f80b7ee6135a8d9b8",
-  "bytes": 107762,
-  "generatedAt": "2026-12-07T16:49:52.739Z",
+  "sha256": "d68de70088e18c546fe82cb0dbda17fd5d897624bfa4b3e87dea38db6c54808b",
+  "bytes": 107776,
+  "generatedAt": "2026-12-08T06:43:16.191Z",
   "latest": "data/latest.json"
 }

@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "source": "101.qq.com",
+  "source": "resg.top (fallback)",
   "region": "CN",
-  "date": "20261228",
+  "date": "resg-16.22",
   "count": 173,
-  "sha256": "ce6fef09cf2d782092a039694f2ee01ed9e580bcbd72a59db07c82e808c1e998",
-  "bytes": 107807,
-  "generatedAt": "2026-12-29T06:54:12.521Z",
+  "sha256": "62cfec79df427130d34ff2b05eb911cc460e1bf207c3400f6eae160344f84872",
+  "bytes": 29480,
+  "generatedAt": "2026-12-29T17:52:29.017Z",
   "latest": "data/latest.json"
 }

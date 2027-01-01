@@ -4,8 +4,8 @@
   "sourceUrl": "https://101.qq.com/#/rankings/hextech",
   "endpoint": "https://mlol.qt.qq.com/go/battle_info/odp_proxy/fuwen_aram_hero_rank_v2",
   "region": "CN",
-  "date": "20261231",
-  "fetchedAt": "2027-01-01T13:30:10.798Z",
+  "date": "20270101",
+  "fetchedAt": "2027-01-01T21:39:11.132Z",
   "count": 173,
   "champions": [
     {
@@ -16,21 +16,21 @@
       "pickRate": 0.1337,
       "topPartners": [
         {
-          "championId": 17,
-          "pickRate": 0.0598,
-          "winRate": 0.5964,
+          "championId": 4,
+          "pickRate": 0.0504,
+          "winRate": 0.6273,
           "rank": 1
         },
         {
-          "championId": 4,
-          "pickRate": 0.0504,
-          "winRate": 0.6272,
+          "championId": 17,
+          "pickRate": 0.0597,
+          "winRate": 0.5964,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0496,
-          "winRate": 0.6323,
+          "winRate": 0.6322,
           "rank": 3
         }
       ],
@@ -45,24 +45,24 @@
       "rank": 2,
       "rankChange": "未变化",
       "winRate": 0.5641,
-      "pickRate": 0.1192,
+      "pickRate": 0.1193,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0566,
-          "winRate": 0.6272,
+          "winRate": 0.6273,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.051,
+          "pickRate": 0.0511,
           "winRate": 0.6631,
           "rank": 2
         },
         {
           "championId": 236,
-          "pickRate": 0.0628,
-          "winRate": 0.5967,
+          "pickRate": 0.0627,
+          "winRate": 0.597,
           "rank": 3
         }
       ],
@@ -76,12 +76,12 @@
       "championId": 157,
       "rank": 3,
       "rankChange": "未变化",
-      "winRate": 0.5895,
-      "pickRate": 0.1168,
+      "winRate": 0.5896,
+      "pickRate": 0.1169,
       "topPartners": [
         {
           "championId": 17,
-          "pickRate": 0.0605,
+          "pickRate": 0.0604,
           "winRate": 0.6389,
           "rank": 1
         },
@@ -94,7 +94,7 @@
         {
           "championId": 223,
           "pickRate": 0.0568,
-          "winRate": 0.6323,
+          "winRate": 0.6322,
           "rank": 3
         }
       ],
@@ -108,8 +108,8 @@
       "championId": 17,
       "rank": 4,
       "rankChange": "未变化",
-      "winRate": 0.5381,
-      "pickRate": 0.138,
+      "winRate": 0.538,
+      "pickRate": 0.1379,
       "topPartners": [
         {
           "championId": 223,
@@ -126,7 +126,7 @@
         {
           "championId": 236,
           "pickRate": 0.0633,
-          "winRate": 0.5763,
+          "winRate": 0.5762,
           "rank": 3
         }
       ],
@@ -140,25 +140,25 @@
       "championId": 236,
       "rank": 5,
       "rankChange": "未变化",
-      "winRate": 0.5258,
+      "winRate": 0.5259,
       "pickRate": 0.1401,
       "topPartners": [
         {
-          "championId": 223,
-          "pickRate": 0.0587,
-          "winRate": 0.5829,
+          "championId": 17,
+          "pickRate": 0.0623,
+          "winRate": 0.5762,
           "rank": 1
         },
         {
-          "championId": 17,
-          "pickRate": 0.0623,
-          "winRate": 0.5763,
+          "championId": 223,
+          "pickRate": 0.0587,
+          "winRate": 0.5828,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0534,
-          "winRate": 0.5967,
+          "winRate": 0.597,
           "rank": 3
         }
       ],
@@ -172,18 +172,18 @@
       "championId": 5,
       "rank": 6,
       "rankChange": "未变化",
-      "winRate": 0.546,
-      "pickRate": 0.1039,
+      "winRate": 0.5459,
+      "pickRate": 0.1036,
       "topPartners": [
         {
           "championId": 17,
-          "pickRate": 0.0573,
+          "pickRate": 0.0572,
           "winRate": 0.5899,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0486,
+          "pickRate": 0.0487,
           "winRate": 0.6168,
           "rank": 2
         },
@@ -204,19 +204,19 @@
       "championId": 25,
       "rank": 7,
       "rankChange": "未变化",
-      "winRate": 0.5386,
+      "winRate": 0.5387,
       "pickRate": 0.1011,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.056,
+          "pickRate": 0.0559,
           "winRate": 0.6085,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.048,
-          "winRate": 0.6431,
+          "winRate": 0.6432,
           "rank": 2
         },
         {
@@ -236,25 +236,25 @@
       "championId": 11,
       "rank": 8,
       "rankChange": "未变化",
-      "winRate": 0.5343,
+      "winRate": 0.5342,
       "pickRate": 0.1097,
       "topPartners": [
         {
           "championId": 17,
           "pickRate": 0.0595,
-          "winRate": 0.5931,
+          "winRate": 0.5929,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0509,
-          "winRate": 0.6165,
+          "winRate": 0.6166,
           "rank": 2
         },
         {
           "championId": 157,
-          "pickRate": 0.0464,
-          "winRate": 0.6012,
+          "pickRate": 0.0465,
+          "winRate": 0.6013,
           "rank": 3
         }
       ],
@@ -274,13 +274,13 @@
         {
           "championId": 223,
           "pickRate": 0.0559,
-          "winRate": 0.5912,
+          "winRate": 0.5913,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.048,
-          "winRate": 0.6253,
+          "pickRate": 0.0481,
+          "winRate": 0.6252,
           "rank": 2
         },
         {
@@ -306,19 +306,19 @@
         {
           "championId": 17,
           "pickRate": 0.0584,
-          "winRate": 0.5828,
+          "winRate": 0.5827,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0542,
-          "winRate": 0.6033,
+          "pickRate": 0.0543,
+          "winRate": 0.6036,
           "rank": 2
         },
         {
           "championId": 223,
-          "pickRate": 0.0545,
-          "winRate": 0.5877,
+          "pickRate": 0.0546,
+          "winRate": 0.5875,
           "rank": 3
         }
       ],
@@ -332,8 +332,8 @@
       "championId": 119,
       "rank": 11,
       "rankChange": "未变化",
-      "winRate": 0.5144,
-      "pickRate": 0.1121,
+      "winRate": 0.5145,
+      "pickRate": 0.1116,
       "topPartners": [
         {
           "championId": 223,
@@ -364,8 +364,8 @@
       "championId": 21,
       "rank": 12,
       "rankChange": "未变化",
-      "winRate": 0.507,
-      "pickRate": 0.1394,
+      "winRate": 0.5071,
+      "pickRate": 0.1393,
       "topPartners": [
         {
           "championId": 223,
@@ -376,12 +376,12 @@
         {
           "championId": 157,
           "pickRate": 0.0514,
-          "winRate": 0.6085,
+          "winRate": 0.6086,
           "rank": 2
         },
         {
           "championId": 4,
-          "pickRate": 0.0521,
+          "pickRate": 0.0522,
           "winRate": 0.5576,
           "rank": 3
         }
@@ -402,19 +402,19 @@
         {
           "championId": 17,
           "pickRate": 0.0609,
-          "winRate": 0.5658,
+          "winRate": 0.5657,
           "rank": 1
         },
         {
           "championId": 223,
           "pickRate": 0.0567,
-          "winRate": 0.5719,
+          "winRate": 0.5718,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0533,
-          "winRate": 0.5854,
+          "winRate": 0.5857,
           "rank": 3
         }
       ],
@@ -429,24 +429,24 @@
       "rank": 14,
       "rankChange": "未变化",
       "winRate": 0.5142,
-      "pickRate": 0.1064,
+      "pickRate": 0.1065,
       "topPartners": [
         {
           "championId": 17,
-          "pickRate": 0.0587,
-          "winRate": 0.5582,
+          "pickRate": 0.0586,
+          "winRate": 0.5581,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0496,
+          "pickRate": 0.0497,
           "winRate": 0.5821,
           "rank": 2
         },
         {
           "championId": 157,
-          "pickRate": 0.047,
-          "winRate": 0.5976,
+          "pickRate": 0.0471,
+          "winRate": 0.5978,
           "rank": 3
         }
       ],
@@ -472,13 +472,13 @@
         {
           "championId": 4,
           "pickRate": 0.0487,
-          "winRate": 0.5952,
+          "winRate": 0.5953,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0475,
-          "winRate": 0.6255,
+          "winRate": 0.6257,
           "rank": 3
         }
       ],
@@ -489,22 +489,118 @@
       ]
     },
     {
-      "championId": 67,
+      "championId": 114,
       "rank": 16,
-      "rankChange": "未变化",
-      "winRate": 0.5145,
-      "pickRate": 0.1001,
+      "rankChange": "上升2位",
+      "winRate": 0.5586,
+      "pickRate": 0.0665,
+      "topPartners": [
+        {
+          "championId": 17,
+          "pickRate": 0.0558,
+          "winRate": 0.6092,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0501,
+          "winRate": 0.6347,
+          "rank": 2
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0446,
+          "winRate": 0.6249,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3078,
+        1058,
+        3131
+      ]
+    },
+    {
+      "championId": 42,
+      "rank": 17,
+      "rankChange": "上升2位",
+      "winRate": 0.5254,
+      "pickRate": 0.0842,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0582,
-          "winRate": 0.5688,
+          "pickRate": 0.0549,
+          "winRate": 0.5872,
+          "rank": 1
+        },
+        {
+          "championId": 17,
+          "pickRate": 0.0568,
+          "winRate": 0.5728,
+          "rank": 2
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0514,
+          "winRate": 0.5939,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3123,
+        1134,
+        1048
+      ]
+    },
+    {
+      "championId": 876,
+      "rank": 18,
+      "rankChange": "下降1位",
+      "winRate": 0.5347,
+      "pickRate": 0.0759,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0552,
+          "winRate": 0.5996,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0482,
+          "winRate": 0.6237,
+          "rank": 2
+        },
+        {
+          "championId": 17,
+          "pickRate": 0.0536,
+          "winRate": 0.5757,
+          "rank": 3
+        }
+      ],
+      "items": [
+        2132,
+        1045,
+        1373
+      ]
+    },
+    {
+      "championId": 67,
+      "rank": 19,
+      "rankChange": "下降3位",
+      "winRate": 0.5145,
+      "pickRate": 0.0997,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0583,
+          "winRate": 0.5687,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0494,
-          "winRate": 0.5844,
+          "winRate": 0.5845,
           "rank": 2
         },
         {
@@ -521,107 +617,107 @@
       ]
     },
     {
-      "championId": 876,
-      "rank": 17,
-      "rankChange": "未变化",
-      "winRate": 0.5347,
-      "pickRate": 0.076,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0552,
-          "winRate": 0.5994,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0482,
-          "winRate": 0.6239,
-          "rank": 2
-        },
-        {
-          "championId": 17,
-          "pickRate": 0.0536,
-          "winRate": 0.5758,
-          "rank": 3
-        }
-      ],
-      "items": [
-        2132,
-        1045,
-        1373
-      ]
-    },
-    {
-      "championId": 114,
-      "rank": 18,
-      "rankChange": "未变化",
-      "winRate": 0.5586,
-      "pickRate": 0.0664,
+      "championId": 36,
+      "rank": 20,
+      "rankChange": "上升1位",
+      "winRate": 0.5146,
+      "pickRate": 0.0981,
       "topPartners": [
         {
           "championId": 17,
-          "pickRate": 0.0558,
-          "winRate": 0.609,
+          "pickRate": 0.0563,
+          "winRate": 0.5616,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0501,
-          "winRate": 0.6348,
+          "pickRate": 0.048,
+          "winRate": 0.5841,
           "rank": 2
         },
         {
           "championId": 157,
-          "pickRate": 0.0445,
-          "winRate": 0.6248,
+          "pickRate": 0.0457,
+          "winRate": 0.5901,
           "rank": 3
         }
       ],
       "items": [
-        3078,
-        1058,
-        3131
+        1353,
+        1041,
+        1181
       ]
     },
     {
-      "championId": 42,
-      "rank": 19,
-      "rankChange": "未变化",
-      "winRate": 0.5253,
-      "pickRate": 0.0842,
+      "championId": 51,
+      "rank": 21,
+      "rankChange": "上升1位",
+      "winRate": 0.4994,
+      "pickRate": 0.1389,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0549,
-          "winRate": 0.5869,
+          "pickRate": 0.0575,
+          "winRate": 0.5635,
           "rank": 1
         },
         {
-          "championId": 17,
-          "pickRate": 0.0568,
-          "winRate": 0.5728,
+          "championId": 4,
+          "pickRate": 0.0531,
+          "winRate": 0.5664,
           "rank": 2
         },
         {
-          "championId": 4,
-          "pickRate": 0.0514,
-          "winRate": 0.5938,
+          "championId": 157,
+          "pickRate": 0.0506,
+          "winRate": 0.5867,
           "rank": 3
         }
       ],
       "items": [
         3123,
-        1134,
-        1048
+        1336,
+        3018
+      ]
+    },
+    {
+      "championId": 48,
+      "rank": 22,
+      "rankChange": "上升1位",
+      "winRate": 0.5075,
+      "pickRate": 0.1049,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0557,
+          "winRate": 0.5521,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0501,
+          "winRate": 0.577,
+          "rank": 2
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0486,
+          "winRate": 0.5949,
+          "rank": 3
+        }
+      ],
+      "items": [
+        2129,
+        2077,
+        3131
       ]
     },
     {
       "championId": 136,
-      "rank": 20,
-      "rankChange": "未变化",
-      "winRate": 0.5143,
-      "pickRate": 0.0998,
+      "rank": 23,
+      "rankChange": "下降3位",
+      "winRate": 0.5142,
+      "pickRate": 0.0997,
       "topPartners": [
         {
           "championId": 223,
@@ -638,7 +734,7 @@
         {
           "championId": 4,
           "pickRate": 0.0491,
-          "winRate": 0.5609,
+          "winRate": 0.5606,
           "rank": 3
         }
       ],
@@ -649,124 +745,28 @@
       ]
     },
     {
-      "championId": 36,
-      "rank": 21,
-      "rankChange": "未变化",
-      "winRate": 0.5147,
-      "pickRate": 0.0982,
-      "topPartners": [
-        {
-          "championId": 17,
-          "pickRate": 0.0564,
-          "winRate": 0.5618,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0479,
-          "winRate": 0.5839,
-          "rank": 2
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0456,
-          "winRate": 0.5902,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1353,
-        1041,
-        1181
-      ]
-    },
-    {
-      "championId": 51,
-      "rank": 22,
-      "rankChange": "上升1位",
-      "winRate": 0.4994,
-      "pickRate": 0.1389,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0576,
-          "winRate": 0.5635,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.053,
-          "winRate": 0.5663,
-          "rank": 2
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0505,
-          "winRate": 0.5865,
-          "rank": 3
-        }
-      ],
-      "items": [
-        3123,
-        1336,
-        3018
-      ]
-    },
-    {
-      "championId": 48,
-      "rank": 23,
-      "rankChange": "下降1位",
-      "winRate": 0.5074,
-      "pickRate": 0.1054,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0557,
-          "winRate": 0.552,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.05,
-          "winRate": 0.5772,
-          "rank": 2
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0485,
-          "winRate": 0.5949,
-          "rank": 3
-        }
-      ],
-      "items": [
-        2129,
-        2077,
-        3131
-      ]
-    },
-    {
       "championId": 10,
       "rank": 24,
       "rankChange": "未变化",
       "winRate": 0.552,
-      "pickRate": 0.0644,
+      "pickRate": 0.0645,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0559,
-          "winRate": 0.5992,
+          "winRate": 0.5991,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0467,
-          "winRate": 0.6121,
+          "pickRate": 0.0468,
+          "winRate": 0.6122,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0464,
-          "winRate": 0.6352,
+          "winRate": 0.6355,
           "rank": 3
         }
       ],
@@ -781,12 +781,12 @@
       "rank": 25,
       "rankChange": "未变化",
       "winRate": 0.5038,
-      "pickRate": 0.1166,
+      "pickRate": 0.1168,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0571,
-          "winRate": 0.5868,
+          "winRate": 0.5871,
           "rank": 1
         },
         {
@@ -798,7 +798,7 @@
         {
           "championId": 17,
           "pickRate": 0.06,
-          "winRate": 0.5507,
+          "winRate": 0.5504,
           "rank": 3
         }
       ],
@@ -809,16 +809,48 @@
       ]
     },
     {
-      "championId": 63,
+      "championId": 141,
       "rank": 26,
-      "rankChange": "未变化",
-      "winRate": 0.5015,
-      "pickRate": 0.1095,
+      "rankChange": "上升1位",
+      "winRate": 0.5267,
+      "pickRate": 0.0706,
+      "topPartners": [
+        {
+          "championId": 17,
+          "pickRate": 0.057,
+          "winRate": 0.5743,
+          "rank": 1
+        },
+        {
+          "championId": 223,
+          "pickRate": 0.054,
+          "winRate": 0.5798,
+          "rank": 2
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0498,
+          "winRate": 0.6022,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1214,
+        1019,
+        2083
+      ]
+    },
+    {
+      "championId": 63,
+      "rank": 27,
+      "rankChange": "下降1位",
+      "winRate": 0.5014,
+      "pickRate": 0.1094,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0579,
-          "winRate": 0.5763,
+          "winRate": 0.5762,
           "rank": 1
         },
         {
@@ -829,7 +861,7 @@
         },
         {
           "championId": 11,
-          "pickRate": 0.0466,
+          "pickRate": 0.0467,
           "winRate": 0.5661,
           "rank": 3
         }
@@ -841,53 +873,21 @@
       ]
     },
     {
-      "championId": 141,
-      "rank": 27,
-      "rankChange": "未变化",
-      "winRate": 0.5267,
-      "pickRate": 0.0705,
-      "topPartners": [
-        {
-          "championId": 17,
-          "pickRate": 0.057,
-          "winRate": 0.5744,
-          "rank": 1
-        },
-        {
-          "championId": 223,
-          "pickRate": 0.054,
-          "winRate": 0.5799,
-          "rank": 2
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0498,
-          "winRate": 0.6021,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1214,
-        1019,
-        2083
-      ]
-    },
-    {
       "championId": 412,
       "rank": 28,
       "rankChange": "未变化",
       "winRate": 0.5148,
-      "pickRate": 0.0713,
+      "pickRate": 0.0714,
       "topPartners": [
         {
           "championId": 236,
           "pickRate": 0.0591,
-          "winRate": 0.5567,
+          "winRate": 0.5569,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0477,
+          "pickRate": 0.0478,
           "winRate": 0.5829,
           "rank": 2
         },
@@ -909,24 +909,24 @@
       "rank": 29,
       "rankChange": "未变化",
       "winRate": 0.5163,
-      "pickRate": 0.0699,
+      "pickRate": 0.0698,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0536,
-          "winRate": 0.5623,
+          "pickRate": 0.0537,
+          "winRate": 0.5624,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0466,
-          "winRate": 0.5774,
+          "winRate": 0.5772,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0455,
-          "winRate": 0.5937,
+          "winRate": 0.594,
           "rank": 3
         }
       ],
@@ -940,13 +940,13 @@
       "championId": 37,
       "rank": 30,
       "rankChange": "未变化",
-      "winRate": 0.5375,
-      "pickRate": 0.0551,
+      "winRate": 0.5374,
+      "pickRate": 0.0552,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.054,
-          "winRate": 0.5873,
+          "winRate": 0.587,
           "rank": 1
         },
         {
@@ -958,7 +958,7 @@
         {
           "championId": 157,
           "pickRate": 0.0479,
-          "winRate": 0.633,
+          "winRate": 0.6332,
           "rank": 3
         }
       ],
@@ -972,57 +972,57 @@
       "championId": 202,
       "rank": 31,
       "rankChange": "未变化",
-      "winRate": 0.4943,
-      "pickRate": 0.1234,
+      "winRate": 0.4944,
+      "pickRate": 0.1236,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0578,
-          "winRate": 0.561,
+          "winRate": 0.5611,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0522,
-          "winRate": 0.564,
+          "winRate": 0.5639,
           "rank": 2
         },
         {
           "championId": 157,
-          "pickRate": 0.0496,
-          "winRate": 0.5845,
+          "pickRate": 0.0497,
+          "winRate": 0.5847,
           "rank": 3
         }
       ],
       "items": [
         1336,
-        3123,
-        3018
+        3018,
+        3123
       ]
     },
     {
       "championId": 3,
       "rank": 32,
       "rankChange": "未变化",
-      "winRate": 0.523,
-      "pickRate": 0.0638,
+      "winRate": 0.5229,
+      "pickRate": 0.064,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0469,
-          "winRate": 0.6173,
+          "winRate": 0.6171,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0471,
-          "winRate": 0.5796,
+          "winRate": 0.5795,
           "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0593,
-          "winRate": 0.5575,
+          "winRate": 0.5574,
           "rank": 3
         }
       ],
@@ -1037,12 +1037,12 @@
       "rank": 33,
       "rankChange": "未变化",
       "winRate": 0.5542,
-      "pickRate": 0.0487,
+      "pickRate": 0.0488,
       "topPartners": [
         {
           "championId": 17,
           "pickRate": 0.0541,
-          "winRate": 0.6002,
+          "winRate": 0.5999,
           "rank": 1
         },
         {
@@ -1054,7 +1054,7 @@
         {
           "championId": 21,
           "pickRate": 0.055,
-          "winRate": 0.5928,
+          "winRate": 0.5926,
           "rank": 3
         }
       ],
@@ -1065,60 +1065,28 @@
       ]
     },
     {
-      "championId": 799,
-      "rank": 34,
-      "rankChange": "未变化",
-      "winRate": 0.5356,
-      "pickRate": 0.0537,
-      "topPartners": [
-        {
-          "championId": 17,
-          "pickRate": 0.0566,
-          "winRate": 0.5877,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0496,
-          "winRate": 0.6126,
-          "rank": 2
-        },
-        {
-          "championId": 223,
-          "pickRate": 0.0512,
-          "winRate": 0.5776,
-          "rank": 3
-        }
-      ],
-      "items": [
-        3078,
-        1004,
-        2083
-      ]
-    },
-    {
       "championId": 23,
-      "rank": 35,
-      "rankChange": "未变化",
-      "winRate": 0.5084,
-      "pickRate": 0.0747,
+      "rank": 34,
+      "rankChange": "上升1位",
+      "winRate": 0.5083,
+      "pickRate": 0.0749,
       "topPartners": [
         {
           "championId": 17,
-          "pickRate": 0.0571,
-          "winRate": 0.5569,
+          "pickRate": 0.0572,
+          "winRate": 0.5565,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.049,
-          "winRate": 0.5806,
+          "winRate": 0.5804,
           "rank": 2
         },
         {
-          "championId": 223,
-          "pickRate": 0.0523,
-          "winRate": 0.5517,
+          "championId": 157,
+          "pickRate": 0.0447,
+          "winRate": 0.5809,
           "rank": 3
         }
       ],
@@ -1129,28 +1097,60 @@
       ]
     },
     {
+      "championId": 799,
+      "rank": 35,
+      "rankChange": "下降1位",
+      "winRate": 0.5357,
+      "pickRate": 0.0534,
+      "topPartners": [
+        {
+          "championId": 17,
+          "pickRate": 0.0565,
+          "winRate": 0.5882,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0496,
+          "winRate": 0.613,
+          "rank": 2
+        },
+        {
+          "championId": 223,
+          "pickRate": 0.0513,
+          "winRate": 0.5774,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3078,
+        1004,
+        2083
+      ]
+    },
+    {
       "championId": 147,
       "rank": 36,
       "rankChange": "未变化",
       "winRate": 0.5136,
-      "pickRate": 0.0667,
+      "pickRate": 0.0664,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0543,
-          "winRate": 0.5877,
+          "pickRate": 0.0544,
+          "winRate": 0.5875,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0475,
-          "winRate": 0.6198,
+          "pickRate": 0.0476,
+          "winRate": 0.6201,
           "rank": 2
         },
         {
           "championId": 11,
           "pickRate": 0.0452,
-          "winRate": 0.5727,
+          "winRate": 0.5725,
           "rank": 3
         }
       ],
@@ -1164,8 +1164,8 @@
       "championId": 103,
       "rank": 37,
       "rankChange": "未变化",
-      "winRate": 0.5169,
-      "pickRate": 0.0613,
+      "winRate": 0.517,
+      "pickRate": 0.0611,
       "topPartners": [
         {
           "championId": 223,
@@ -1175,14 +1175,14 @@
         },
         {
           "championId": 157,
-          "pickRate": 0.0474,
-          "winRate": 0.6168,
+          "pickRate": 0.0475,
+          "winRate": 0.6169,
           "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0603,
-          "winRate": 0.5473,
+          "winRate": 0.5474,
           "rank": 3
         }
       ],
@@ -1196,25 +1196,25 @@
       "championId": 887,
       "rank": 38,
       "rankChange": "未变化",
-      "winRate": 0.5421,
-      "pickRate": 0.0466,
+      "winRate": 0.542,
+      "pickRate": 0.0463,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0525,
-          "winRate": 0.5823,
+          "winRate": 0.5821,
           "rank": 1
         },
         {
           "championId": 17,
-          "pickRate": 0.053,
-          "winRate": 0.5808,
+          "pickRate": 0.0529,
+          "winRate": 0.5807,
           "rank": 2
         },
         {
           "championId": 4,
-          "pickRate": 0.0449,
-          "winRate": 0.6066,
+          "pickRate": 0.045,
+          "winRate": 0.6065,
           "rank": 3
         }
       ],
@@ -1229,12 +1229,12 @@
       "rank": 39,
       "rankChange": "未变化",
       "winRate": 0.517,
-      "pickRate": 0.0604,
+      "pickRate": 0.0605,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0516,
-          "winRate": 0.6241,
+          "winRate": 0.6242,
           "rank": 1
         },
         {
@@ -1246,39 +1246,39 @@
         {
           "championId": 4,
           "pickRate": 0.0481,
-          "winRate": 0.5797,
+          "winRate": 0.5794,
           "rank": 3
         }
       ],
       "items": [
         1353,
-        1152,
-        2077
+        2077,
+        1152
       ]
     },
     {
       "championId": 234,
       "rank": 40,
       "rankChange": "未变化",
-      "winRate": 0.5271,
+      "winRate": 0.5272,
       "pickRate": 0.0517,
       "topPartners": [
         {
           "championId": 17,
           "pickRate": 0.0563,
-          "winRate": 0.5807,
+          "winRate": 0.5806,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0497,
-          "winRate": 0.6126,
+          "winRate": 0.6127,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0437,
-          "winRate": 0.6027,
+          "winRate": 0.6028,
           "rank": 3
         }
       ],
@@ -1293,7 +1293,7 @@
       "rank": 41,
       "rankChange": "未变化",
       "winRate": 0.5072,
-      "pickRate": 0.0685,
+      "pickRate": 0.0687,
       "topPartners": [
         {
           "championId": 17,
@@ -1303,21 +1303,21 @@
         },
         {
           "championId": 4,
-          "pickRate": 0.0498,
-          "winRate": 0.5821,
+          "pickRate": 0.0499,
+          "winRate": 0.5822,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0458,
-          "winRate": 0.5923,
+          "winRate": 0.5925,
           "rank": 3
         }
       ],
       "items": [
         1004,
         1007,
-        3060
+        1048
       ]
     },
     {
@@ -1330,19 +1330,19 @@
         {
           "championId": 4,
           "pickRate": 0.053,
-          "winRate": 0.5499,
+          "winRate": 0.55,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0514,
-          "winRate": 0.5828,
+          "winRate": 0.5829,
           "rank": 2
         },
         {
           "championId": 17,
           "pickRate": 0.0623,
-          "winRate": 0.5259,
+          "winRate": 0.5256,
           "rank": 3
         }
       ],
@@ -1353,42 +1353,10 @@
       ]
     },
     {
-      "championId": 105,
-      "rank": 43,
-      "rankChange": "未变化",
-      "winRate": 0.496,
-      "pickRate": 0.0851,
-      "topPartners": [
-        {
-          "championId": 4,
-          "pickRate": 0.0479,
-          "winRate": 0.5578,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.047,
-          "winRate": 0.5914,
-          "rank": 2
-        },
-        {
-          "championId": 236,
-          "pickRate": 0.0597,
-          "winRate": 0.531,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1019,
-        3150,
-        3078
-      ]
-    },
-    {
       "championId": 50,
-      "rank": 44,
-      "rankChange": "未变化",
-      "winRate": 0.4944,
+      "rank": 43,
+      "rankChange": "上升1位",
+      "winRate": 0.4945,
       "pickRate": 0.0885,
       "topPartners": [
         {
@@ -1400,13 +1368,13 @@
         {
           "championId": 157,
           "pickRate": 0.0471,
-          "winRate": 0.5792,
+          "winRate": 0.5793,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0467,
-          "winRate": 0.5554,
+          "winRate": 0.5556,
           "rank": 3
         }
       ],
@@ -1414,6 +1382,38 @@
         1353,
         1015,
         1152
+      ]
+    },
+    {
+      "championId": 105,
+      "rank": 44,
+      "rankChange": "下降1位",
+      "winRate": 0.4959,
+      "pickRate": 0.0851,
+      "topPartners": [
+        {
+          "championId": 4,
+          "pickRate": 0.0479,
+          "winRate": 0.5577,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.047,
+          "winRate": 0.5915,
+          "rank": 2
+        },
+        {
+          "championId": 236,
+          "pickRate": 0.0597,
+          "winRate": 0.5308,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1019,
+        3150,
+        3078
       ]
     },
     {
@@ -1426,19 +1426,19 @@
         {
           "championId": 223,
           "pickRate": 0.0537,
-          "winRate": 0.5921,
+          "winRate": 0.5919,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0482,
-          "winRate": 0.6232,
+          "winRate": 0.6234,
           "rank": 2
         },
         {
           "championId": 11,
           "pickRate": 0.0454,
-          "winRate": 0.575,
+          "winRate": 0.5751,
           "rank": 3
         }
       ],
@@ -1452,25 +1452,25 @@
       "championId": 55,
       "rank": 46,
       "rankChange": "未变化",
-      "winRate": 0.4935,
-      "pickRate": 0.0897,
+      "winRate": 0.4936,
+      "pickRate": 0.0893,
       "topPartners": [
         {
           "championId": 4,
-          "pickRate": 0.0503,
-          "winRate": 0.5654,
+          "pickRate": 0.0504,
+          "winRate": 0.5655,
           "rank": 1
         },
         {
           "championId": 17,
-          "pickRate": 0.0561,
-          "winRate": 0.5437,
+          "pickRate": 0.056,
+          "winRate": 0.5439,
           "rank": 2
         },
         {
           "championId": 157,
-          "pickRate": 0.0468,
-          "winRate": 0.5813,
+          "pickRate": 0.0469,
+          "winRate": 0.5815,
           "rank": 3
         }
       ],
@@ -1483,26 +1483,26 @@
     {
       "championId": 122,
       "rank": 47,
-      "rankChange": "上升1位",
-      "winRate": 0.4974,
+      "rankChange": "未变化",
+      "winRate": 0.4975,
       "pickRate": 0.0749,
       "topPartners": [
         {
           "championId": 4,
-          "pickRate": 0.0473,
-          "winRate": 0.5675,
+          "pickRate": 0.0474,
+          "winRate": 0.5678,
           "rank": 1
         },
         {
           "championId": 17,
           "pickRate": 0.0558,
-          "winRate": 0.5348,
+          "winRate": 0.5349,
           "rank": 2
         },
         {
           "championId": 157,
-          "pickRate": 0.0435,
-          "winRate": 0.5791,
+          "pickRate": 0.0436,
+          "winRate": 0.5793,
           "rank": 3
         }
       ],
@@ -1515,14 +1515,14 @@
     {
       "championId": 78,
       "rank": 48,
-      "rankChange": "下降1位",
+      "rankChange": "未变化",
       "winRate": 0.5362,
       "pickRate": 0.0395,
       "topPartners": [
         {
           "championId": 4,
           "pickRate": 0.0466,
-          "winRate": 0.6108,
+          "winRate": 0.6109,
           "rank": 1
         },
         {
@@ -1534,7 +1534,7 @@
         {
           "championId": 17,
           "pickRate": 0.0533,
-          "winRate": 0.5793,
+          "winRate": 0.5797,
           "rank": 3
         }
       ],
@@ -1548,25 +1548,25 @@
       "championId": 26,
       "rank": 49,
       "rankChange": "未变化",
-      "winRate": 0.5246,
-      "pickRate": 0.0485,
+      "winRate": 0.5245,
+      "pickRate": 0.0484,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0528,
-          "winRate": 0.5967,
+          "winRate": 0.5965,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0458,
-          "winRate": 0.6313,
+          "pickRate": 0.0459,
+          "winRate": 0.6312,
           "rank": 2
         },
         {
           "championId": 11,
           "pickRate": 0.0449,
-          "winRate": 0.5858,
+          "winRate": 0.5855,
           "rank": 3
         }
       ],
@@ -1581,7 +1581,7 @@
       "rank": 50,
       "rankChange": "未变化",
       "winRate": 0.4839,
-      "pickRate": 0.1041,
+      "pickRate": 0.1044,
       "topPartners": [
         {
           "championId": 17,
@@ -1592,13 +1592,13 @@
         {
           "championId": 223,
           "pickRate": 0.0547,
-          "winRate": 0.5394,
+          "winRate": 0.5393,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0522,
-          "winRate": 0.5614,
+          "winRate": 0.5613,
           "rank": 3
         }
       ],
@@ -1609,59 +1609,27 @@
       ]
     },
     {
-      "championId": 45,
-      "rank": 51,
-      "rankChange": "未变化",
-      "winRate": 0.499,
-      "pickRate": 0.0688,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0524,
-          "winRate": 0.565,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0468,
-          "winRate": 0.601,
-          "rank": 2
-        },
-        {
-          "championId": 11,
-          "pickRate": 0.0464,
-          "winRate": 0.5538,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1030,
-        1373,
-        2132
-      ]
-    },
-    {
       "championId": 90,
-      "rank": 52,
-      "rankChange": "未变化",
-      "winRate": 0.5101,
-      "pickRate": 0.056,
+      "rank": 51,
+      "rankChange": "上升1位",
+      "winRate": 0.5099,
+      "pickRate": 0.0564,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0535,
-          "winRate": 0.5765,
+          "winRate": 0.5764,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0485,
-          "winRate": 0.6117,
+          "winRate": 0.6113,
           "rank": 2
         },
         {
           "championId": 236,
-          "pickRate": 0.0599,
+          "pickRate": 0.0598,
           "winRate": 0.5437,
           "rank": 3
         }
@@ -1674,10 +1642,10 @@
     },
     {
       "championId": 910,
-      "rank": 53,
-      "rankChange": "未变化",
-      "winRate": 0.5263,
-      "pickRate": 0.0411,
+      "rank": 52,
+      "rankChange": "上升1位",
+      "winRate": 0.5264,
+      "pickRate": 0.041,
       "topPartners": [
         {
           "championId": 223,
@@ -1688,13 +1656,13 @@
         {
           "championId": 157,
           "pickRate": 0.0473,
-          "winRate": 0.6377,
+          "winRate": 0.6381,
           "rank": 2
         },
         {
           "championId": 11,
           "pickRate": 0.0453,
-          "winRate": 0.588,
+          "winRate": 0.5881,
           "rank": 3
         }
       ],
@@ -1702,6 +1670,38 @@
         1045,
         1373,
         1030
+      ]
+    },
+    {
+      "championId": 45,
+      "rank": 53,
+      "rankChange": "下降2位",
+      "winRate": 0.499,
+      "pickRate": 0.0687,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0523,
+          "winRate": 0.565,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0469,
+          "winRate": 0.601,
+          "rank": 2
+        },
+        {
+          "championId": 11,
+          "pickRate": 0.0464,
+          "winRate": 0.5537,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1030,
+        1373,
+        2132
       ]
     },
     {
@@ -1713,20 +1713,20 @@
       "topPartners": [
         {
           "championId": 4,
-          "pickRate": 0.0523,
-          "winRate": 0.5658,
+          "pickRate": 0.0524,
+          "winRate": 0.5655,
           "rank": 1
         },
         {
           "championId": 223,
           "pickRate": 0.0542,
-          "winRate": 0.5488,
+          "winRate": 0.549,
           "rank": 2
         },
         {
           "championId": 17,
           "pickRate": 0.0575,
-          "winRate": 0.5468,
+          "winRate": 0.5469,
           "rank": 3
         }
       ],
@@ -1741,24 +1741,24 @@
       "rank": 55,
       "rankChange": "未变化",
       "winRate": 0.4923,
-      "pickRate": 0.08,
+      "pickRate": 0.0804,
       "topPartners": [
         {
           "championId": 17,
           "pickRate": 0.0552,
-          "winRate": 0.5307,
+          "winRate": 0.5306,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.048,
-          "winRate": 0.5672,
+          "winRate": 0.5671,
           "rank": 2
         },
         {
           "championId": 157,
-          "pickRate": 0.0478,
-          "winRate": 0.5851,
+          "pickRate": 0.0479,
+          "winRate": 0.5848,
           "rank": 3
         }
       ],
@@ -1773,24 +1773,24 @@
       "rank": 56,
       "rankChange": "未变化",
       "winRate": 0.4934,
-      "pickRate": 0.0797,
+      "pickRate": 0.0794,
       "topPartners": [
         {
           "championId": 236,
           "pickRate": 0.0601,
-          "winRate": 0.5366,
+          "winRate": 0.5367,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0471,
-          "winRate": 0.5822,
+          "winRate": 0.5821,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0479,
-          "winRate": 0.5553,
+          "winRate": 0.5552,
           "rank": 3
         }
       ],
@@ -1801,22 +1801,54 @@
       ]
     },
     {
-      "championId": 526,
+      "championId": 54,
       "rank": 57,
       "rankChange": "上升1位",
-      "winRate": 0.5382,
+      "winRate": 0.481,
+      "pickRate": 0.1009,
+      "topPartners": [
+        {
+          "championId": 157,
+          "pickRate": 0.056,
+          "winRate": 0.5873,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0485,
+          "winRate": 0.5372,
+          "rank": 2
+        },
+        {
+          "championId": 236,
+          "pickRate": 0.0607,
+          "winRate": 0.5127,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3049,
+        1088,
+        1353
+      ]
+    },
+    {
+      "championId": 526,
+      "rank": 58,
+      "rankChange": "下降1位",
+      "winRate": 0.5381,
       "pickRate": 0.0336,
       "topPartners": [
         {
           "championId": 157,
-          "pickRate": 0.0483,
-          "winRate": 0.631,
+          "pickRate": 0.0484,
+          "winRate": 0.6312,
           "rank": 1
         },
         {
           "championId": 236,
           "pickRate": 0.058,
-          "winRate": 0.5763,
+          "winRate": 0.5761,
           "rank": 2
         },
         {
@@ -1833,92 +1865,28 @@
       ]
     },
     {
-      "championId": 54,
-      "rank": 58,
-      "rankChange": "下降1位",
-      "winRate": 0.4811,
-      "pickRate": 0.101,
-      "topPartners": [
-        {
-          "championId": 157,
-          "pickRate": 0.0559,
-          "winRate": 0.5873,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0485,
-          "winRate": 0.5372,
-          "rank": 2
-        },
-        {
-          "championId": 236,
-          "pickRate": 0.0607,
-          "winRate": 0.5128,
-          "rank": 3
-        }
-      ],
-      "items": [
-        3049,
-        1088,
-        1353
-      ]
-    },
-    {
-      "championId": 68,
+      "championId": 115,
       "rank": 59,
       "rankChange": "上升1位",
-      "winRate": 0.4973,
-      "pickRate": 0.0647,
+      "winRate": 0.4979,
+      "pickRate": 0.0632,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0536,
-          "winRate": 0.5553,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0473,
-          "winRate": 0.5936,
-          "rank": 2
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0444,
-          "winRate": 0.5592,
-          "rank": 3
-        }
-      ],
-      "items": [
-        2132,
-        3060,
-        1045
-      ]
-    },
-    {
-      "championId": 115,
-      "rank": 60,
-      "rankChange": "下降1位",
-      "winRate": 0.4978,
-      "pickRate": 0.0637,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0536,
-          "winRate": 0.5711,
+          "pickRate": 0.0537,
+          "winRate": 0.5715,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0471,
-          "winRate": 0.5987,
+          "winRate": 0.5988,
           "rank": 2
         },
         {
           "championId": 11,
           "pickRate": 0.0464,
-          "winRate": 0.563,
+          "winRate": 0.5631,
           "rank": 3
         }
       ],
@@ -1929,28 +1897,60 @@
       ]
     },
     {
+      "championId": 893,
+      "rank": 60,
+      "rankChange": "上升2位",
+      "winRate": 0.5064,
+      "pickRate": 0.0535,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0527,
+          "winRate": 0.5733,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.048,
+          "winRate": 0.6082,
+          "rank": 2
+        },
+        {
+          "championId": 11,
+          "pickRate": 0.0453,
+          "winRate": 0.555,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1029,
+        3150,
+        1030
+      ]
+    },
+    {
       "championId": 107,
       "rank": 61,
-      "rankChange": "上升2位",
-      "winRate": 0.4994,
+      "rankChange": "未变化",
+      "winRate": 0.4993,
       "pickRate": 0.0606,
       "topPartners": [
         {
           "championId": 17,
-          "pickRate": 0.0564,
-          "winRate": 0.5539,
+          "pickRate": 0.0563,
+          "winRate": 0.5535,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0503,
-          "winRate": 0.5771,
+          "winRate": 0.5773,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0451,
-          "winRate": 0.5785,
+          "winRate": 0.5783,
           "rank": 3
         }
       ],
@@ -1961,60 +1961,28 @@
       ]
     },
     {
-      "championId": 893,
-      "rank": 62,
-      "rankChange": "下降1位",
-      "winRate": 0.5064,
-      "pickRate": 0.0534,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0527,
-          "winRate": 0.5732,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.048,
-          "winRate": 0.6081,
-          "rank": 2
-        },
-        {
-          "championId": 11,
-          "pickRate": 0.0453,
-          "winRate": 0.5551,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1029,
-        3150,
-        2132
-      ]
-    },
-    {
       "championId": 350,
-      "rank": 63,
-      "rankChange": "下降1位",
+      "rank": 62,
+      "rankChange": "上升1位",
       "winRate": 0.5339,
-      "pickRate": 0.0349,
+      "pickRate": 0.035,
       "topPartners": [
         {
           "championId": 157,
-          "pickRate": 0.0508,
-          "winRate": 0.635,
+          "pickRate": 0.0509,
+          "winRate": 0.6352,
           "rank": 1
         },
         {
           "championId": 236,
           "pickRate": 0.0623,
-          "winRate": 0.5774,
+          "winRate": 0.5778,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0465,
-          "winRate": 0.6048,
+          "winRate": 0.6052,
           "rank": 3
         }
       ],
@@ -2025,60 +1993,60 @@
       ]
     },
     {
-      "championId": 101,
-      "rank": 64,
-      "rankChange": "未变化",
-      "winRate": 0.4958,
-      "pickRate": 0.0672,
+      "championId": 68,
+      "rank": 63,
+      "rankChange": "下降4位",
+      "winRate": 0.4974,
+      "pickRate": 0.0643,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0552,
-          "winRate": 0.5628,
+          "pickRate": 0.0537,
+          "winRate": 0.5553,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0469,
-          "winRate": 0.6015,
+          "pickRate": 0.0473,
+          "winRate": 0.5939,
           "rank": 2
         },
         {
-          "championId": 11,
-          "pickRate": 0.0453,
-          "winRate": 0.5503,
+          "championId": 4,
+          "pickRate": 0.0444,
+          "winRate": 0.5595,
           "rank": 3
         }
       ],
       "items": [
-        1030,
-        1048,
-        1373
+        2132,
+        3060,
+        1045
       ]
     },
     {
       "championId": 110,
-      "rank": 65,
-      "rankChange": "未变化",
-      "winRate": 0.48,
-      "pickRate": 0.1008,
+      "rank": 64,
+      "rankChange": "上升1位",
+      "winRate": 0.4801,
+      "pickRate": 0.1005,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0563,
-          "winRate": 0.5491,
+          "winRate": 0.5492,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0483,
-          "winRate": 0.5802,
+          "winRate": 0.5803,
           "rank": 2
         },
         {
           "championId": 4,
-          "pickRate": 0.0503,
-          "winRate": 0.5398,
+          "pickRate": 0.0504,
+          "winRate": 0.5399,
           "rank": 3
         }
       ],
@@ -2089,22 +2057,54 @@
       ]
     },
     {
+      "championId": 101,
+      "rank": 65,
+      "rankChange": "下降1位",
+      "winRate": 0.4959,
+      "pickRate": 0.0671,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0552,
+          "winRate": 0.5629,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0469,
+          "winRate": 0.6016,
+          "rank": 2
+        },
+        {
+          "championId": 236,
+          "pickRate": 0.0582,
+          "winRate": 0.5301,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1030,
+        1048,
+        1373
+      ]
+    },
+    {
       "championId": 35,
       "rank": 66,
-      "rankChange": "上升3位",
-      "winRate": 0.4797,
-      "pickRate": 0.1001,
+      "rankChange": "未变化",
+      "winRate": 0.4796,
+      "pickRate": 0.1,
       "topPartners": [
         {
           "championId": 236,
           "pickRate": 0.0618,
-          "winRate": 0.5233,
+          "winRate": 0.5231,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0514,
-          "winRate": 0.5563,
+          "pickRate": 0.0515,
+          "winRate": 0.5562,
           "rank": 2
         },
         {
@@ -2123,26 +2123,26 @@
     {
       "championId": 120,
       "rank": 67,
-      "rankChange": "下降1位",
-      "winRate": 0.4824,
-      "pickRate": 0.0845,
+      "rankChange": "未变化",
+      "winRate": 0.4823,
+      "pickRate": 0.0849,
       "topPartners": [
         {
           "championId": 17,
           "pickRate": 0.0567,
-          "winRate": 0.5276,
+          "winRate": 0.5274,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0492,
-          "winRate": 0.5501,
+          "winRate": 0.5502,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0463,
-          "winRate": 0.5537,
+          "winRate": 0.5535,
           "rank": 3
         }
       ],
@@ -2155,58 +2155,58 @@
     {
       "championId": 134,
       "rank": 68,
-      "rankChange": "下降1位",
+      "rankChange": "未变化",
       "winRate": 0.5069,
       "pickRate": 0.0502,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0533,
-          "winRate": 0.5784,
+          "pickRate": 0.0532,
+          "winRate": 0.5782,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0489,
-          "winRate": 0.6142,
+          "pickRate": 0.049,
+          "winRate": 0.6143,
           "rank": 2
         },
         {
           "championId": 11,
-          "pickRate": 0.0455,
-          "winRate": 0.5627,
+          "pickRate": 0.0456,
+          "winRate": 0.5623,
           "rank": 3
         }
       ],
       "items": [
         1030,
         3150,
-        1373
+        1048
       ]
     },
     {
       "championId": 98,
       "rank": 69,
-      "rankChange": "下降1位",
-      "winRate": 0.5134,
+      "rankChange": "未变化",
+      "winRate": 0.5133,
       "pickRate": 0.0441,
       "topPartners": [
         {
           "championId": 4,
           "pickRate": 0.0457,
-          "winRate": 0.5788,
+          "winRate": 0.5791,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0433,
-          "winRate": 0.6035,
+          "winRate": 0.6037,
           "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0572,
-          "winRate": 0.5441,
+          "winRate": 0.5439,
           "rank": 3
         }
       ],
@@ -2220,25 +2220,25 @@
       "championId": 161,
       "rank": 70,
       "rankChange": "未变化",
-      "winRate": 0.5044,
-      "pickRate": 0.0499,
+      "winRate": 0.5045,
+      "pickRate": 0.05,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0558,
-          "winRate": 0.5725,
+          "winRate": 0.5727,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0473,
-          "winRate": 0.6109,
+          "winRate": 0.6112,
           "rank": 2
         },
         {
           "championId": 11,
           "pickRate": 0.0453,
-          "winRate": 0.5627,
+          "winRate": 0.5628,
           "rank": 3
         }
       ],
@@ -2252,13 +2252,13 @@
       "championId": 102,
       "rank": 71,
       "rankChange": "未变化",
-      "winRate": 0.5249,
+      "winRate": 0.5248,
       "pickRate": 0.0341,
       "topPartners": [
         {
           "championId": 17,
-          "pickRate": 0.0528,
-          "winRate": 0.5671,
+          "pickRate": 0.0527,
+          "winRate": 0.5672,
           "rank": 1
         },
         {
@@ -2270,7 +2270,7 @@
         {
           "championId": 157,
           "pickRate": 0.0439,
-          "winRate": 0.5985,
+          "winRate": 0.5983,
           "rank": 3
         }
       ],
@@ -2281,28 +2281,60 @@
       ]
     },
     {
-      "championId": 16,
+      "championId": 41,
       "rank": 72,
-      "rankChange": "未变化",
-      "winRate": 0.509,
-      "pickRate": 0.0415,
+      "rankChange": "上升2位",
+      "winRate": 0.4785,
+      "pickRate": 0.1002,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0576,
+          "winRate": 0.5498,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0487,
+          "winRate": 0.5675,
+          "rank": 2
+        },
+        {
+          "championId": 17,
+          "pickRate": 0.0594,
+          "winRate": 0.5238,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3123,
+        1092,
+        3018
+      ]
+    },
+    {
+      "championId": 16,
+      "rank": 73,
+      "rankChange": "下降1位",
+      "winRate": 0.5091,
+      "pickRate": 0.0417,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0545,
-          "winRate": 0.559,
+          "winRate": 0.5593,
           "rank": 1
         },
         {
           "championId": 236,
           "pickRate": 0.0598,
-          "winRate": 0.5545,
+          "winRate": 0.5547,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0473,
-          "winRate": 0.6082,
+          "winRate": 0.6083,
           "rank": 3
         }
       ],
@@ -2314,14 +2346,14 @@
     },
     {
       "championId": 904,
-      "rank": 73,
-      "rankChange": "未变化",
-      "winRate": 0.5243,
-      "pickRate": 0.0346,
+      "rank": 74,
+      "rankChange": "下降1位",
+      "winRate": 0.5242,
+      "pickRate": 0.0347,
       "topPartners": [
         {
           "championId": 17,
-          "pickRate": 0.0541,
+          "pickRate": 0.0542,
           "winRate": 0.5725,
           "rank": 1
         },
@@ -2333,8 +2365,8 @@
         },
         {
           "championId": 223,
-          "pickRate": 0.05,
-          "winRate": 0.5635,
+          "pickRate": 0.0499,
+          "winRate": 0.5639,
           "rank": 3
         }
       ],
@@ -2345,72 +2377,8 @@
       ]
     },
     {
-      "championId": 41,
-      "rank": 74,
-      "rankChange": "未变化",
-      "winRate": 0.4787,
-      "pickRate": 0.0998,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0576,
-          "winRate": 0.5502,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0487,
-          "winRate": 0.5673,
-          "rank": 2
-        },
-        {
-          "championId": 17,
-          "pickRate": 0.0594,
-          "winRate": 0.5241,
-          "rank": 3
-        }
-      ],
-      "items": [
-        3123,
-        1092,
-        3018
-      ]
-    },
-    {
-      "championId": 27,
-      "rank": 75,
-      "rankChange": "上升1位",
-      "winRate": 0.4975,
-      "pickRate": 0.0556,
-      "topPartners": [
-        {
-          "championId": 157,
-          "pickRate": 0.0463,
-          "winRate": 0.5877,
-          "rank": 1
-        },
-        {
-          "championId": 236,
-          "pickRate": 0.0584,
-          "winRate": 0.5353,
-          "rank": 2
-        },
-        {
-          "championId": 223,
-          "pickRate": 0.0511,
-          "winRate": 0.5438,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1353,
-        1045,
-        2132
-      ]
-    },
-    {
       "championId": 81,
-      "rank": 76,
+      "rank": 75,
       "rankChange": "上升1位",
       "winRate": 0.4689,
       "pickRate": 0.1371,
@@ -2430,7 +2398,7 @@
         {
           "championId": 4,
           "pickRate": 0.0533,
-          "winRate": 0.5328,
+          "winRate": 0.5327,
           "rank": 3
         }
       ],
@@ -2441,28 +2409,60 @@
       ]
     },
     {
+      "championId": 27,
+      "rank": 76,
+      "rankChange": "下降1位",
+      "winRate": 0.4974,
+      "pickRate": 0.0558,
+      "topPartners": [
+        {
+          "championId": 157,
+          "pickRate": 0.0463,
+          "winRate": 0.5879,
+          "rank": 1
+        },
+        {
+          "championId": 223,
+          "pickRate": 0.051,
+          "winRate": 0.5437,
+          "rank": 2
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0468,
+          "winRate": 0.554,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1353,
+        1045,
+        2132
+      ]
+    },
+    {
       "championId": 800,
       "rank": 77,
-      "rankChange": "上升1位",
-      "winRate": 0.4964,
-      "pickRate": 0.0584,
+      "rankChange": "未变化",
+      "winRate": 0.4962,
+      "pickRate": 0.0589,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0539,
-          "winRate": 0.5606,
+          "winRate": 0.5604,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0465,
-          "winRate": 0.5938,
+          "winRate": 0.5937,
           "rank": 2
         },
         {
           "championId": 11,
           "pickRate": 0.046,
-          "winRate": 0.5514,
+          "winRate": 0.5511,
           "rank": 3
         }
       ],
@@ -2475,26 +2475,26 @@
     {
       "championId": 111,
       "rank": 78,
-      "rankChange": "下降3位",
-      "winRate": 0.4966,
+      "rankChange": "未变化",
+      "winRate": 0.4965,
       "pickRate": 0.0579,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0471,
-          "winRate": 0.5911,
+          "winRate": 0.591,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0477,
+          "pickRate": 0.0478,
           "winRate": 0.5548,
           "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0603,
-          "winRate": 0.5339,
+          "winRate": 0.5341,
           "rank": 3
         }
       ],
@@ -2508,24 +2508,24 @@
       "championId": 89,
       "rank": 79,
       "rankChange": "未变化",
-      "winRate": 0.5003,
-      "pickRate": 0.0495,
+      "winRate": 0.5004,
+      "pickRate": 0.0492,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0437,
-          "winRate": 0.5878,
+          "winRate": 0.588,
           "rank": 1
         },
         {
           "championId": 236,
-          "pickRate": 0.0581,
-          "winRate": 0.5372,
+          "pickRate": 0.0582,
+          "winRate": 0.5376,
           "rank": 2
         },
         {
           "championId": 4,
-          "pickRate": 0.0451,
+          "pickRate": 0.0452,
           "winRate": 0.5632,
           "rank": 3
         }
@@ -2540,25 +2540,25 @@
       "championId": 8,
       "rank": 80,
       "rankChange": "未变化",
-      "winRate": 0.4794,
-      "pickRate": 0.0849,
+      "winRate": 0.4793,
+      "pickRate": 0.0852,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0539,
-          "winRate": 0.5267,
+          "winRate": 0.5265,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0472,
-          "winRate": 0.5633,
+          "winRate": 0.5631,
           "rank": 2
         },
         {
           "championId": 17,
-          "pickRate": 0.0554,
-          "winRate": 0.5238,
+          "pickRate": 0.0553,
+          "winRate": 0.5235,
           "rank": 3
         }
       ],
@@ -2572,25 +2572,25 @@
       "championId": 235,
       "rank": 81,
       "rankChange": "未变化",
-      "winRate": 0.4793,
+      "winRate": 0.4796,
       "pickRate": 0.0812,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0583,
-          "winRate": 0.5422,
+          "winRate": 0.5425,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0493,
-          "winRate": 0.5441,
+          "winRate": 0.5445,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0477,
-          "winRate": 0.5768,
+          "winRate": 0.5772,
           "rank": 3
         }
       ],
@@ -2601,22 +2601,86 @@
       ]
     },
     {
-      "championId": 30,
+      "championId": 75,
       "rank": 82,
-      "rankChange": "未变化",
-      "winRate": 0.4592,
-      "pickRate": 0.1243,
+      "rankChange": "上升2位",
+      "winRate": 0.4961,
+      "pickRate": 0.0523,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0579,
-          "winRate": 0.5219,
+          "pickRate": 0.0524,
+          "winRate": 0.5448,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0459,
+          "winRate": 0.5589,
+          "rank": 2
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.044,
+          "winRate": 0.5752,
+          "rank": 3
+        }
+      ],
+      "items": [
+        2111,
+        3049,
+        1353
+      ]
+    },
+    {
+      "championId": 143,
+      "rank": 83,
+      "rankChange": "上升2位",
+      "winRate": 0.5013,
+      "pickRate": 0.0406,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0554,
+          "winRate": 0.5685,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0476,
+          "winRate": 0.6037,
+          "rank": 2
+        },
+        {
+          "championId": 236,
+          "pickRate": 0.0581,
+          "winRate": 0.5382,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1104,
+        1045,
+        1373
+      ]
+    },
+    {
+      "championId": 30,
+      "rank": 84,
+      "rankChange": "下降2位",
+      "winRate": 0.4592,
+      "pickRate": 0.1239,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.058,
+          "winRate": 0.5217,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0502,
-          "winRate": 0.557,
+          "winRate": 0.5571,
           "rank": 2
         },
         {
@@ -2633,118 +2697,22 @@
       ]
     },
     {
-      "championId": 24,
-      "rank": 83,
-      "rankChange": "未变化",
-      "winRate": 0.4946,
-      "pickRate": 0.0538,
-      "topPartners": [
-        {
-          "championId": 4,
-          "pickRate": 0.0466,
-          "winRate": 0.5627,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0427,
-          "winRate": 0.5777,
-          "rank": 2
-        },
-        {
-          "championId": 17,
-          "pickRate": 0.0551,
-          "winRate": 0.5309,
-          "rank": 3
-        }
-      ],
-      "items": [
-        3131,
-        2111,
-        3078
-      ]
-    },
-    {
-      "championId": 75,
-      "rank": 84,
-      "rankChange": "未变化",
-      "winRate": 0.4962,
-      "pickRate": 0.0521,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0524,
-          "winRate": 0.5449,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0459,
-          "winRate": 0.5592,
-          "rank": 2
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0439,
-          "winRate": 0.575,
-          "rank": 3
-        }
-      ],
-      "items": [
-        2111,
-        3049,
-        1353
-      ]
-    },
-    {
-      "championId": 143,
-      "rank": 85,
-      "rankChange": "上升1位",
-      "winRate": 0.5013,
-      "pickRate": 0.0405,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0555,
-          "winRate": 0.5685,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0476,
-          "winRate": 0.6035,
-          "rank": 2
-        },
-        {
-          "championId": 236,
-          "pickRate": 0.0581,
-          "winRate": 0.5379,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1104,
-        1045,
-        1373
-      ]
-    },
-    {
       "championId": 99,
-      "rank": 86,
+      "rank": 85,
       "rankChange": "上升1位",
       "winRate": 0.4902,
       "pickRate": 0.0614,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0531,
+          "pickRate": 0.053,
           "winRate": 0.5585,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0458,
-          "winRate": 0.5947,
+          "winRate": 0.5945,
           "rank": 2
         },
         {
@@ -2761,28 +2729,60 @@
       ]
     },
     {
+      "championId": 24,
+      "rank": 86,
+      "rankChange": "下降3位",
+      "winRate": 0.4944,
+      "pickRate": 0.0539,
+      "topPartners": [
+        {
+          "championId": 4,
+          "pickRate": 0.0466,
+          "winRate": 0.5626,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0427,
+          "winRate": 0.5773,
+          "rank": 2
+        },
+        {
+          "championId": 17,
+          "pickRate": 0.0551,
+          "winRate": 0.5304,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3131,
+        2111,
+        3078
+      ]
+    },
+    {
       "championId": 14,
       "rank": 87,
-      "rankChange": "下降2位",
+      "rankChange": "未变化",
       "winRate": 0.4966,
-      "pickRate": 0.0505,
+      "pickRate": 0.0507,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0449,
-          "winRate": 0.5886,
+          "winRate": 0.5887,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0465,
-          "winRate": 0.5566,
+          "winRate": 0.5565,
           "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0571,
-          "winRate": 0.5285,
+          "winRate": 0.5283,
           "rank": 3
         }
       ],
@@ -2796,25 +2796,25 @@
       "championId": 40,
       "rank": 88,
       "rankChange": "未变化",
-      "winRate": 0.5257,
-      "pickRate": 0.0255,
+      "winRate": 0.5255,
+      "pickRate": 0.0257,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0495,
-          "winRate": 0.6267,
+          "winRate": 0.626,
           "rank": 1
         },
         {
           "championId": 223,
-          "pickRate": 0.0493,
-          "winRate": 0.586,
+          "pickRate": 0.0492,
+          "winRate": 0.5854,
           "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0624,
-          "winRate": 0.5672,
+          "winRate": 0.5671,
           "rank": 3
         }
       ],
@@ -2825,92 +2825,60 @@
       ]
     },
     {
-      "championId": 62,
+      "championId": 56,
       "rank": 89,
       "rankChange": "上升1位",
-      "winRate": 0.4905,
-      "pickRate": 0.0572,
-      "topPartners": [
-        {
-          "championId": 157,
-          "pickRate": 0.0476,
-          "winRate": 0.577,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0474,
-          "winRate": 0.5639,
-          "rank": 2
-        },
-        {
-          "championId": 17,
-          "pickRate": 0.0547,
-          "winRate": 0.5309,
-          "rank": 3
-        }
-      ],
-      "items": [
-        2111,
-        3078,
-        1007
-      ]
-    },
-    {
-      "championId": 56,
-      "rank": 90,
-      "rankChange": "下降1位",
-      "winRate": 0.4999,
-      "pickRate": 0.0404,
+      "winRate": 0.5,
+      "pickRate": 0.0402,
       "topPartners": [
         {
           "championId": 17,
           "pickRate": 0.0554,
-          "winRate": 0.5494,
+          "winRate": 0.5495,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0477,
-          "winRate": 0.5762,
+          "pickRate": 0.0478,
+          "winRate": 0.5763,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0425,
-          "winRate": 0.5758,
+          "winRate": 0.5763,
           "rank": 3
         }
       ],
       "items": [
+        3123,
         3131,
-        1007,
-        1310
+        1007
       ]
     },
     {
       "championId": 22,
-      "rank": 91,
-      "rankChange": "未变化",
-      "winRate": 0.4441,
-      "pickRate": 0.1458,
+      "rank": 90,
+      "rankChange": "上升1位",
+      "winRate": 0.444,
+      "pickRate": 0.1457,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0599,
-          "winRate": 0.5049,
+          "winRate": 0.5048,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0506,
+          "pickRate": 0.0507,
           "winRate": 0.5479,
           "rank": 2
         },
         {
           "championId": 4,
-          "pickRate": 0.0518,
-          "winRate": 0.4976,
+          "pickRate": 0.0519,
+          "winRate": 0.4975,
           "rank": 3
         }
       ],
@@ -2921,11 +2889,43 @@
       ]
     },
     {
+      "championId": 62,
+      "rank": 91,
+      "rankChange": "下降2位",
+      "winRate": 0.4905,
+      "pickRate": 0.0572,
+      "topPartners": [
+        {
+          "championId": 157,
+          "pickRate": 0.0477,
+          "winRate": 0.5771,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0475,
+          "winRate": 0.564,
+          "rank": 2
+        },
+        {
+          "championId": 17,
+          "pickRate": 0.0547,
+          "winRate": 0.531,
+          "rank": 3
+        }
+      ],
+      "items": [
+        2111,
+        3078,
+        1007
+      ]
+    },
+    {
       "championId": 222,
       "rank": 92,
       "rankChange": "未变化",
       "winRate": 0.4706,
-      "pickRate": 0.0873,
+      "pickRate": 0.0876,
       "topPartners": [
         {
           "championId": 223,
@@ -2936,77 +2936,45 @@
         {
           "championId": 4,
           "pickRate": 0.051,
-          "winRate": 0.5333,
+          "winRate": 0.5334,
           "rank": 2
         },
         {
           "championId": 17,
           "pickRate": 0.0575,
-          "winRate": 0.5155,
+          "winRate": 0.5154,
           "rank": 3
         }
       ],
       "items": [
         3123,
         1336,
-        1225
-      ]
-    },
-    {
-      "championId": 31,
-      "rank": 93,
-      "rankChange": "上升1位",
-      "winRate": 0.4763,
-      "pickRate": 0.0807,
-      "topPartners": [
-        {
-          "championId": 157,
-          "pickRate": 0.0475,
-          "winRate": 0.5701,
-          "rank": 1
-        },
-        {
-          "championId": 223,
-          "pickRate": 0.0514,
-          "winRate": 0.5211,
-          "rank": 2
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0471,
-          "winRate": 0.5359,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1353,
-        1041,
-        1152
+        1071
       ]
     },
     {
       "championId": 121,
-      "rank": 94,
-      "rankChange": "下降1位",
-      "winRate": 0.4857,
-      "pickRate": 0.0601,
+      "rank": 93,
+      "rankChange": "上升1位",
+      "winRate": 0.4856,
+      "pickRate": 0.0604,
       "topPartners": [
         {
           "championId": 17,
-          "pickRate": 0.0564,
-          "winRate": 0.5352,
+          "pickRate": 0.0565,
+          "winRate": 0.5351,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.05,
-          "winRate": 0.5697,
+          "winRate": 0.5694,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0442,
-          "winRate": 0.5679,
+          "winRate": 0.5676,
           "rank": 3
         }
       ],
@@ -3017,10 +2985,42 @@
       ]
     },
     {
+      "championId": 31,
+      "rank": 94,
+      "rankChange": "下降1位",
+      "winRate": 0.4764,
+      "pickRate": 0.0804,
+      "topPartners": [
+        {
+          "championId": 157,
+          "pickRate": 0.0476,
+          "winRate": 0.5702,
+          "rank": 1
+        },
+        {
+          "championId": 223,
+          "pickRate": 0.0514,
+          "winRate": 0.5213,
+          "rank": 2
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0471,
+          "winRate": 0.5361,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1353,
+        1041,
+        1152
+      ]
+    },
+    {
       "championId": 39,
       "rank": 95,
       "rankChange": "未变化",
-      "winRate": 0.5009,
+      "winRate": 0.501,
       "pickRate": 0.0361,
       "topPartners": [
         {
@@ -3032,13 +3032,13 @@
         {
           "championId": 17,
           "pickRate": 0.0548,
-          "winRate": 0.5488,
+          "winRate": 0.5487,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0425,
-          "winRate": 0.5658,
+          "winRate": 0.5665,
           "rank": 3
         }
       ],
@@ -3051,41 +3051,41 @@
     {
       "championId": 804,
       "rank": 96,
-      "rankChange": "上升1位",
-      "winRate": 0.4954,
+      "rankChange": "未变化",
+      "winRate": 0.4955,
       "pickRate": 0.0478,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0565,
-          "winRate": 0.5587,
+          "pickRate": 0.0564,
+          "winRate": 0.5584,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0496,
-          "winRate": 0.5523,
+          "winRate": 0.552,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0463,
-          "winRate": 0.5755,
+          "winRate": 0.5758,
           "rank": 3
         }
       ],
       "items": [
         1336,
-        3131,
-        1077
+        1077,
+        3131
       ]
     },
     {
       "championId": 29,
       "rank": 97,
-      "rankChange": "下降1位",
+      "rankChange": "未变化",
       "winRate": 0.4763,
-      "pickRate": 0.0793,
+      "pickRate": 0.0791,
       "topPartners": [
         {
           "championId": 223,
@@ -3095,14 +3095,14 @@
         },
         {
           "championId": 17,
-          "pickRate": 0.0556,
-          "winRate": 0.528,
+          "pickRate": 0.0555,
+          "winRate": 0.5281,
           "rank": 2
         },
         {
           "championId": 4,
-          "pickRate": 0.0494,
-          "winRate": 0.5405,
+          "pickRate": 0.0495,
+          "winRate": 0.5404,
           "rank": 3
         }
       ],
@@ -3113,60 +3113,28 @@
       ]
     },
     {
-      "championId": 74,
-      "rank": 98,
-      "rankChange": "未变化",
-      "winRate": 0.5041,
-      "pickRate": 0.0327,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0542,
-          "winRate": 0.5708,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0456,
-          "winRate": 0.5997,
-          "rank": 2
-        },
-        {
-          "championId": 11,
-          "pickRate": 0.0448,
-          "winRate": 0.5569,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1104,
-        1045,
-        1030
-      ]
-    },
-    {
       "championId": 266,
-      "rank": 99,
-      "rankChange": "未变化",
-      "winRate": 0.4784,
-      "pickRate": 0.0671,
+      "rank": 98,
+      "rankChange": "上升1位",
+      "winRate": 0.4786,
+      "pickRate": 0.0672,
       "topPartners": [
         {
           "championId": 4,
           "pickRate": 0.049,
-          "winRate": 0.5563,
+          "winRate": 0.5567,
           "rank": 1
         },
         {
           "championId": 17,
           "pickRate": 0.0567,
-          "winRate": 0.5193,
+          "winRate": 0.5196,
           "rank": 2
         },
         {
           "championId": 223,
           "pickRate": 0.0543,
-          "winRate": 0.5215,
+          "winRate": 0.5218,
           "rank": 3
         }
       ],
@@ -3177,92 +3145,156 @@
       ]
     },
     {
+      "championId": 74,
+      "rank": 99,
+      "rankChange": "下降1位",
+      "winRate": 0.5041,
+      "pickRate": 0.0327,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0543,
+          "winRate": 0.5711,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0456,
+          "winRate": 0.5999,
+          "rank": 2
+        },
+        {
+          "championId": 11,
+          "pickRate": 0.0449,
+          "winRate": 0.5565,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1104,
+        1045,
+        1030
+      ]
+    },
+    {
       "championId": 91,
       "rank": 100,
       "rankChange": "未变化",
-      "winRate": 0.4888,
-      "pickRate": 0.0508,
+      "winRate": 0.4889,
+      "pickRate": 0.0509,
       "topPartners": [
         {
           "championId": 17,
           "pickRate": 0.0561,
-          "winRate": 0.5442,
+          "winRate": 0.5443,
           "rank": 1
         },
         {
           "championId": 223,
           "pickRate": 0.0527,
-          "winRate": 0.5476,
+          "winRate": 0.5478,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0496,
-          "winRate": 0.5665,
+          "winRate": 0.5668,
           "rank": 3
         }
       ],
       "items": [
-        3123,
         1007,
-        1048
+        1048,
+        2083
       ]
     },
     {
       "championId": 76,
       "rank": 101,
       "rankChange": "未变化",
-      "winRate": 0.4726,
+      "winRate": 0.4725,
       "pickRate": 0.0738,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0538,
-          "winRate": 0.5247,
+          "winRate": 0.5244,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0479,
-          "winRate": 0.5437,
+          "pickRate": 0.048,
+          "winRate": 0.544,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0478,
-          "winRate": 0.573,
+          "winRate": 0.5731,
           "rank": 3
         }
       ],
       "items": [
         3150,
         1373,
-        3086
+        2072
+      ]
+    },
+    {
+      "championId": 53,
+      "rank": 102,
+      "rankChange": "上升2位",
+      "winRate": 0.4663,
+      "pickRate": 0.076,
+      "topPartners": [
+        {
+          "championId": 236,
+          "pickRate": 0.0606,
+          "winRate": 0.5069,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0482,
+          "winRate": 0.5254,
+          "rank": 2
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.046,
+          "winRate": 0.5666,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1068,
+        1353,
+        2072
       ]
     },
     {
       "championId": 79,
-      "rank": 102,
-      "rankChange": "上升1位",
-      "winRate": 0.4882,
+      "rank": 103,
+      "rankChange": "下降1位",
+      "winRate": 0.4883,
       "pickRate": 0.0486,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0502,
-          "winRate": 0.5936,
+          "winRate": 0.5937,
           "rank": 1
         },
         {
           "championId": 236,
           "pickRate": 0.0586,
-          "winRate": 0.5293,
+          "winRate": 0.5291,
           "rank": 2
         },
         {
           "championId": 223,
           "pickRate": 0.0509,
-          "winRate": 0.5363,
+          "winRate": 0.5367,
           "rank": 3
         }
       ],
@@ -3274,27 +3306,27 @@
     },
     {
       "championId": 38,
-      "rank": 103,
+      "rank": 104,
       "rankChange": "下降1位",
       "winRate": 0.4993,
       "pickRate": 0.0318,
       "topPartners": [
         {
           "championId": 157,
-          "pickRate": 0.0452,
-          "winRate": 0.5918,
+          "pickRate": 0.0453,
+          "winRate": 0.5919,
           "rank": 1
         },
         {
           "championId": 236,
           "pickRate": 0.0564,
-          "winRate": 0.5365,
+          "winRate": 0.5363,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0441,
-          "winRate": 0.5661,
+          "winRate": 0.5664,
           "rank": 3
         }
       ],
@@ -3305,48 +3337,16 @@
       ]
     },
     {
-      "championId": 53,
-      "rank": 104,
-      "rankChange": "未变化",
-      "winRate": 0.4664,
-      "pickRate": 0.0756,
-      "topPartners": [
-        {
-          "championId": 236,
-          "pickRate": 0.0606,
-          "winRate": 0.5069,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0481,
-          "winRate": 0.5253,
-          "rank": 2
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.046,
-          "winRate": 0.5667,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1068,
-        1353,
-        2072
-      ]
-    },
-    {
       "championId": 59,
       "rank": 105,
       "rankChange": "未变化",
       "winRate": 0.4589,
-      "pickRate": 0.0825,
+      "pickRate": 0.0826,
       "topPartners": [
         {
           "championId": 4,
           "pickRate": 0.0491,
-          "winRate": 0.5243,
+          "winRate": 0.5244,
           "rank": 1
         },
         {
@@ -3358,129 +3358,33 @@
         {
           "championId": 223,
           "pickRate": 0.0531,
-          "winRate": 0.5035,
+          "winRate": 0.5038,
           "rank": 3
         }
       ],
       "items": [
         1007,
         1310,
-        1353
-      ]
-    },
-    {
-      "championId": 15,
-      "rank": 106,
-      "rankChange": "未变化",
-      "winRate": 0.4805,
-      "pickRate": 0.0524,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0557,
-          "winRate": 0.5489,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0477,
-          "winRate": 0.5445,
-          "rank": 2
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0455,
-          "winRate": 0.5569,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1336,
-        1077,
-        1225
-      ]
-    },
-    {
-      "championId": 427,
-      "rank": 107,
-      "rankChange": "未变化",
-      "winRate": 0.5184,
-      "pickRate": 0.0128,
-      "topPartners": [
-        {
-          "championId": 236,
-          "pickRate": 0.0598,
-          "winRate": 0.5682,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0465,
-          "winRate": 0.6235,
-          "rank": 2
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0451,
-          "winRate": 0.5946,
-          "rank": 3
-        }
-      ],
-      "items": [
-        3163,
-        1373,
-        1037
-      ]
-    },
-    {
-      "championId": 18,
-      "rank": 108,
-      "rankChange": "未变化",
-      "winRate": 0.4741,
-      "pickRate": 0.0663,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0562,
-          "winRate": 0.5324,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0487,
-          "winRate": 0.5346,
-          "rank": 2
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0459,
-          "winRate": 0.5577,
-          "rank": 3
-        }
-      ],
-      "items": [
-        2096,
-        1336,
-        1225
+        1048
       ]
     },
     {
       "championId": 163,
-      "rank": 109,
-      "rankChange": "未变化",
-      "winRate": 0.5013,
+      "rank": 106,
+      "rankChange": "上升3位",
+      "winRate": 0.5014,
       "pickRate": 0.0273,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0542,
-          "winRate": 0.5761,
+          "winRate": 0.5762,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0482,
-          "winRate": 0.6085,
+          "pickRate": 0.0483,
+          "winRate": 0.6086,
           "rank": 2
         },
         {
@@ -3497,28 +3401,124 @@
       ]
     },
     {
-      "championId": 895,
-      "rank": 110,
+      "championId": 427,
+      "rank": 107,
       "rankChange": "未变化",
-      "winRate": 0.5196,
-      "pickRate": 0.009,
+      "winRate": 0.5189,
+      "pickRate": 0.0127,
+      "topPartners": [
+        {
+          "championId": 236,
+          "pickRate": 0.0598,
+          "winRate": 0.5685,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0465,
+          "winRate": 0.6245,
+          "rank": 2
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0451,
+          "winRate": 0.5945,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3163,
+        1373,
+        1037
+      ]
+    },
+    {
+      "championId": 18,
+      "rank": 108,
+      "rankChange": "未变化",
+      "winRate": 0.4741,
+      "pickRate": 0.0662,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0543,
-          "winRate": 0.573,
+          "pickRate": 0.0562,
+          "winRate": 0.5324,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0456,
-          "winRate": 0.5905,
+          "pickRate": 0.0488,
+          "winRate": 0.5346,
+          "rank": 2
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0459,
+          "winRate": 0.5576,
+          "rank": 3
+        }
+      ],
+      "items": [
+        2096,
+        1336,
+        1225
+      ]
+    },
+    {
+      "championId": 15,
+      "rank": 109,
+      "rankChange": "下降3位",
+      "winRate": 0.4804,
+      "pickRate": 0.0523,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0557,
+          "winRate": 0.549,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0477,
+          "winRate": 0.5446,
+          "rank": 2
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0455,
+          "winRate": 0.5569,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1336,
+        1077,
+        1225
+      ]
+    },
+    {
+      "championId": 895,
+      "rank": 110,
+      "rankChange": "未变化",
+      "winRate": 0.5196,
+      "pickRate": 0.0091,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0543,
+          "winRate": 0.5729,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0457,
+          "winRate": 0.5894,
           "rank": 2
         },
         {
           "championId": 17,
-          "pickRate": 0.0521,
-          "winRate": 0.5664,
+          "pickRate": 0.052,
+          "winRate": 0.5656,
           "rank": 3
         }
       ],
@@ -3529,28 +3529,60 @@
       ]
     },
     {
-      "championId": 64,
+      "championId": 44,
       "rank": 111,
-      "rankChange": "未变化",
+      "rankChange": "上升2位",
+      "winRate": 0.5143,
+      "pickRate": 0.0143,
+      "topPartners": [
+        {
+          "championId": 157,
+          "pickRate": 0.0437,
+          "winRate": 0.6107,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0426,
+          "winRate": 0.5796,
+          "rank": 2
+        },
+        {
+          "championId": 236,
+          "pickRate": 0.0576,
+          "winRate": 0.5476,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1353,
+        3049,
+        3163
+      ]
+    },
+    {
+      "championId": 64,
+      "rank": 112,
+      "rankChange": "下降1位",
       "winRate": 0.4597,
       "pickRate": 0.0746,
       "topPartners": [
         {
           "championId": 17,
           "pickRate": 0.0576,
-          "winRate": 0.5023,
+          "winRate": 0.5026,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0507,
-          "winRate": 0.5442,
+          "winRate": 0.5443,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0482,
-          "winRate": 0.5469,
+          "winRate": 0.5468,
           "rank": 3
         }
       ],
@@ -3562,27 +3594,27 @@
     },
     {
       "championId": 523,
-      "rank": 112,
-      "rankChange": "未变化",
+      "rank": 113,
+      "rankChange": "下降1位",
       "winRate": 0.491,
       "pickRate": 0.0365,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0551,
+          "pickRate": 0.055,
           "winRate": 0.5526,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0492,
+          "pickRate": 0.0493,
           "winRate": 0.551,
           "rank": 2
         },
         {
           "championId": 17,
           "pickRate": 0.0541,
-          "winRate": 0.5379,
+          "winRate": 0.5376,
           "rank": 3
         }
       ],
@@ -3593,60 +3625,28 @@
       ]
     },
     {
-      "championId": 44,
-      "rank": 113,
-      "rankChange": "未变化",
-      "winRate": 0.514,
-      "pickRate": 0.0145,
-      "topPartners": [
-        {
-          "championId": 157,
-          "pickRate": 0.0436,
-          "winRate": 0.6101,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0426,
-          "winRate": 0.5791,
-          "rank": 2
-        },
-        {
-          "championId": 5,
-          "pickRate": 0.0431,
-          "winRate": 0.5691,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1353,
-        3049,
-        3163
-      ]
-    },
-    {
       "championId": 43,
       "rank": 114,
       "rankChange": "未变化",
       "winRate": 0.4877,
-      "pickRate": 0.0388,
+      "pickRate": 0.039,
       "topPartners": [
         {
           "championId": 236,
           "pickRate": 0.0591,
-          "winRate": 0.5308,
+          "winRate": 0.5307,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0466,
-          "winRate": 0.5909,
+          "pickRate": 0.0467,
+          "winRate": 0.5906,
           "rank": 2
         },
         {
           "championId": 223,
           "pickRate": 0.0529,
-          "winRate": 0.5388,
+          "winRate": 0.539,
           "rank": 3
         }
       ],
@@ -3660,25 +3660,25 @@
       "championId": 888,
       "rank": 115,
       "rankChange": "未变化",
-      "winRate": 0.508,
-      "pickRate": 0.0177,
+      "winRate": 0.5081,
+      "pickRate": 0.0176,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0517,
-          "winRate": 0.5678,
+          "winRate": 0.5677,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0471,
-          "winRate": 0.6211,
+          "pickRate": 0.0472,
+          "winRate": 0.6209,
           "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0602,
-          "winRate": 0.5463,
+          "winRate": 0.5469,
           "rank": 3
         }
       ],
@@ -3692,25 +3692,25 @@
       "championId": 555,
       "rank": 116,
       "rankChange": "未变化",
-      "winRate": 0.4742,
-      "pickRate": 0.0566,
+      "winRate": 0.4743,
+      "pickRate": 0.0563,
       "topPartners": [
         {
           "championId": 4,
-          "pickRate": 0.0481,
-          "winRate": 0.5538,
+          "pickRate": 0.0482,
+          "winRate": 0.5539,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0442,
-          "winRate": 0.5695,
+          "winRate": 0.5696,
           "rank": 2
         },
         {
-          "championId": 17,
-          "pickRate": 0.0564,
-          "winRate": 0.5127,
+          "championId": 223,
+          "pickRate": 0.0523,
+          "winRate": 0.518,
           "rank": 3
         }
       ],
@@ -3736,19 +3736,19 @@
         {
           "championId": 157,
           "pickRate": 0.0466,
-          "winRate": 0.5811,
+          "winRate": 0.581,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.047,
-          "winRate": 0.542,
+          "winRate": 0.5424,
           "rank": 3
         }
       ],
       "items": [
-        3150,
         1029,
+        3150,
         1211
       ]
     },
@@ -3757,50 +3757,50 @@
       "rank": 118,
       "rankChange": "未变化",
       "winRate": 0.4808,
-      "pickRate": 0.0405,
+      "pickRate": 0.0404,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0553,
-          "winRate": 0.5483,
+          "winRate": 0.5486,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0464,
-          "winRate": 0.5811,
+          "pickRate": 0.0463,
+          "winRate": 0.5812,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0455,
-          "winRate": 0.5351,
+          "winRate": 0.535,
           "rank": 3
         }
       ],
       "items": [
         2096,
         3086,
-        3058
+        1071
       ]
     },
     {
       "championId": 267,
       "rank": 119,
       "rankChange": "未变化",
-      "winRate": 0.5003,
-      "pickRate": 0.0202,
+      "winRate": 0.5006,
+      "pickRate": 0.0201,
       "topPartners": [
         {
           "championId": 157,
-          "pickRate": 0.0498,
-          "winRate": 0.6077,
+          "pickRate": 0.0499,
+          "winRate": 0.6086,
           "rank": 1
         },
         {
           "championId": 223,
           "pickRate": 0.0528,
-          "winRate": 0.5629,
+          "winRate": 0.5636,
           "rank": 2
         },
         {
@@ -3817,60 +3817,28 @@
       ]
     },
     {
-      "championId": 902,
-      "rank": 120,
-      "rankChange": "上升4位",
-      "winRate": 0.4969,
-      "pickRate": 0.0237,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0492,
-          "winRate": 0.5654,
-          "rank": 1
-        },
-        {
-          "championId": 236,
-          "pickRate": 0.0648,
-          "winRate": 0.5384,
-          "rank": 2
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0466,
-          "winRate": 0.5995,
-          "rank": 3
-        }
-      ],
-      "items": [
-        3163,
-        1373,
-        2104
-      ]
-    },
-    {
       "championId": 82,
-      "rank": 121,
-      "rankChange": "下降1位",
+      "rank": 120,
+      "rankChange": "上升1位",
       "winRate": 0.4607,
-      "pickRate": 0.0623,
+      "pickRate": 0.0625,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0517,
-          "winRate": 0.5057,
+          "winRate": 0.5061,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0457,
-          "winRate": 0.5221,
+          "winRate": 0.5224,
           "rank": 2
         },
         {
           "championId": 157,
-          "pickRate": 0.045,
-          "winRate": 0.5435,
+          "pickRate": 0.0451,
+          "winRate": 0.5436,
           "rank": 3
         }
       ],
@@ -3882,123 +3850,59 @@
     },
     {
       "championId": 360,
-      "rank": 122,
-      "rankChange": "下降1位",
+      "rank": 121,
+      "rankChange": "上升1位",
       "winRate": 0.4788,
       "pickRate": 0.0431,
       "topPartners": [
         {
           "championId": 4,
           "pickRate": 0.0486,
-          "winRate": 0.559,
+          "winRate": 0.5592,
           "rank": 1
         },
         {
           "championId": 17,
           "pickRate": 0.0544,
-          "winRate": 0.5274,
+          "winRate": 0.5272,
           "rank": 2
         },
         {
           "championId": 223,
           "pickRate": 0.0562,
-          "winRate": 0.5237,
+          "winRate": 0.5234,
           "rank": 3
         }
       ],
       "items": [
         1077,
-        1336,
-        1134
-      ]
-    },
-    {
-      "championId": 32,
-      "rank": 123,
-      "rankChange": "未变化",
-      "winRate": 0.4808,
-      "pickRate": 0.0373,
-      "topPartners": [
-        {
-          "championId": 157,
-          "pickRate": 0.0442,
-          "winRate": 0.5698,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0446,
-          "winRate": 0.5435,
-          "rank": 2
-        },
-        {
-          "championId": 236,
-          "pickRate": 0.0577,
-          "winRate": 0.5149,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1353,
-        3049,
-        1041
-      ]
-    },
-    {
-      "championId": 86,
-      "rank": 124,
-      "rankChange": "下降2位",
-      "winRate": 0.457,
-      "pickRate": 0.0647,
-      "topPartners": [
-        {
-          "championId": 4,
-          "pickRate": 0.0471,
-          "winRate": 0.5275,
-          "rank": 1
-        },
-        {
-          "championId": 17,
-          "pickRate": 0.0555,
-          "winRate": 0.4952,
-          "rank": 2
-        },
-        {
-          "championId": 223,
-          "pickRate": 0.0511,
-          "winRate": 0.4998,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1214,
-        2111,
-        1353
+        1134,
+        3131
       ]
     },
     {
       "championId": 61,
-      "rank": 125,
-      "rankChange": "未变化",
+      "rank": 122,
+      "rankChange": "上升3位",
       "winRate": 0.4884,
-      "pickRate": 0.0335,
+      "pickRate": 0.0337,
       "topPartners": [
         {
           "championId": 157,
-          "pickRate": 0.0522,
-          "winRate": 0.6029,
+          "pickRate": 0.0523,
+          "winRate": 0.6031,
           "rank": 1
         },
         {
           "championId": 223,
-          "pickRate": 0.0559,
-          "winRate": 0.5492,
+          "pickRate": 0.0558,
+          "winRate": 0.5497,
           "rank": 2
         },
         {
           "championId": 5,
-          "pickRate": 0.0438,
-          "winRate": 0.5552,
+          "pickRate": 0.0437,
+          "winRate": 0.5551,
           "rank": 3
         }
       ],
@@ -4009,16 +3913,112 @@
       ]
     },
     {
+      "championId": 902,
+      "rank": 123,
+      "rankChange": "下降3位",
+      "winRate": 0.4967,
+      "pickRate": 0.0239,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0492,
+          "winRate": 0.5654,
+          "rank": 1
+        },
+        {
+          "championId": 236,
+          "pickRate": 0.0647,
+          "winRate": 0.5388,
+          "rank": 2
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0466,
+          "winRate": 0.599,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3163,
+        1373,
+        2104
+      ]
+    },
+    {
+      "championId": 86,
+      "rank": 124,
+      "rankChange": "未变化",
+      "winRate": 0.4569,
+      "pickRate": 0.0646,
+      "topPartners": [
+        {
+          "championId": 4,
+          "pickRate": 0.0471,
+          "winRate": 0.5274,
+          "rank": 1
+        },
+        {
+          "championId": 17,
+          "pickRate": 0.0554,
+          "winRate": 0.495,
+          "rank": 2
+        },
+        {
+          "championId": 223,
+          "pickRate": 0.051,
+          "winRate": 0.4994,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1214,
+        2111,
+        1041
+      ]
+    },
+    {
+      "championId": 32,
+      "rank": 125,
+      "rankChange": "下降2位",
+      "winRate": 0.4807,
+      "pickRate": 0.0373,
+      "topPartners": [
+        {
+          "championId": 157,
+          "pickRate": 0.0443,
+          "winRate": 0.57,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0446,
+          "winRate": 0.5429,
+          "rank": 2
+        },
+        {
+          "championId": 236,
+          "pickRate": 0.0577,
+          "winRate": 0.5148,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1353,
+        3049,
+        1041
+      ]
+    },
+    {
       "championId": 1,
       "rank": 126,
       "rankChange": "未变化",
-      "winRate": 0.4966,
+      "winRate": 0.4967,
       "pickRate": 0.0218,
       "topPartners": [
         {
           "championId": 157,
-          "pickRate": 0.0466,
-          "winRate": 0.6037,
+          "pickRate": 0.0467,
+          "winRate": 0.6038,
           "rank": 1
         },
         {
@@ -4030,14 +4030,14 @@
         {
           "championId": 236,
           "pickRate": 0.057,
-          "winRate": 0.5377,
+          "winRate": 0.5381,
           "rank": 3
         }
       ],
       "items": [
         1104,
         3150,
-        1030
+        3055
       ]
     },
     {
@@ -4045,17 +4045,17 @@
       "rank": 127,
       "rankChange": "未变化",
       "winRate": 0.4814,
-      "pickRate": 0.0336,
+      "pickRate": 0.0334,
       "topPartners": [
         {
           "championId": 4,
-          "pickRate": 0.0473,
-          "winRate": 0.5588,
+          "pickRate": 0.0474,
+          "winRate": 0.559,
           "rank": 1
         },
         {
           "championId": 17,
-          "pickRate": 0.0554,
+          "pickRate": 0.0553,
           "winRate": 0.5235,
           "rank": 2
         },
@@ -4073,48 +4073,16 @@
       ]
     },
     {
-      "championId": 498,
+      "championId": 516,
       "rank": 128,
       "rankChange": "上升1位",
-      "winRate": 0.4785,
-      "pickRate": 0.0378,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.058,
-          "winRate": 0.5423,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0481,
-          "winRate": 0.5419,
-          "rank": 2
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0451,
-          "winRate": 0.5614,
-          "rank": 3
-        }
-      ],
-      "items": [
-        1336,
-        2096,
-        1077
-      ]
-    },
-    {
-      "championId": 516,
-      "rank": 129,
-      "rankChange": "下降1位",
-      "winRate": 0.4773,
-      "pickRate": 0.0409,
+      "winRate": 0.4774,
+      "pickRate": 0.0406,
       "topPartners": [
         {
           "championId": 157,
-          "pickRate": 0.047,
-          "winRate": 0.5663,
+          "pickRate": 0.0471,
+          "winRate": 0.5664,
           "rank": 1
         },
         {
@@ -4125,8 +4093,8 @@
         },
         {
           "championId": 223,
-          "pickRate": 0.0488,
-          "winRate": 0.5231,
+          "pickRate": 0.0489,
+          "winRate": 0.5234,
           "rank": 3
         }
       ],
@@ -4137,28 +4105,60 @@
       ]
     },
     {
+      "championId": 498,
+      "rank": 129,
+      "rankChange": "下降1位",
+      "winRate": 0.4784,
+      "pickRate": 0.0381,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.058,
+          "winRate": 0.5427,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0481,
+          "winRate": 0.5425,
+          "rank": 2
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.045,
+          "winRate": 0.561,
+          "rank": 3
+        }
+      ],
+      "items": [
+        1336,
+        2096,
+        1077
+      ]
+    },
+    {
       "championId": 711,
       "rank": 130,
       "rankChange": "未变化",
-      "winRate": 0.4914,
-      "pickRate": 0.0244,
+      "winRate": 0.4915,
+      "pickRate": 0.0242,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0511,
-          "winRate": 0.5557,
+          "winRate": 0.5556,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0462,
-          "winRate": 0.5914,
+          "pickRate": 0.0463,
+          "winRate": 0.5918,
           "rank": 2
         },
         {
           "championId": 11,
           "pickRate": 0.0462,
-          "winRate": 0.5462,
+          "winRate": 0.546,
           "rank": 3
         }
       ],
@@ -4172,32 +4172,32 @@
       "championId": 240,
       "rank": 131,
       "rankChange": "未变化",
-      "winRate": 0.4976,
-      "pickRate": 0.0101,
+      "winRate": 0.4979,
+      "pickRate": 0.01,
       "topPartners": [
         {
           "championId": 17,
-          "pickRate": 0.0546,
-          "winRate": 0.5378,
+          "pickRate": 0.0545,
+          "winRate": 0.5388,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0451,
-          "winRate": 0.5759,
+          "winRate": 0.5767,
           "rank": 2
         },
         {
           "championId": 223,
-          "pickRate": 0.0475,
-          "winRate": 0.5365,
+          "pickRate": 0.0476,
+          "winRate": 0.5359,
           "rank": 3
         }
       ],
       "items": [
         3131,
         1353,
-        1181
+        1007
       ]
     },
     {
@@ -4210,13 +4210,13 @@
         {
           "championId": 157,
           "pickRate": 0.0443,
-          "winRate": 0.57,
+          "winRate": 0.5706,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0453,
-          "winRate": 0.5445,
+          "winRate": 0.545,
           "rank": 2
         },
         {
@@ -4237,7 +4237,7 @@
       "rank": 133,
       "rankChange": "未变化",
       "winRate": 0.4821,
-      "pickRate": 0.0288,
+      "pickRate": 0.0289,
       "topPartners": [
         {
           "championId": 4,
@@ -4248,13 +4248,13 @@
         {
           "championId": 157,
           "pickRate": 0.0425,
-          "winRate": 0.5654,
+          "winRate": 0.566,
           "rank": 2
         },
         {
           "championId": 17,
           "pickRate": 0.0535,
-          "winRate": 0.5162,
+          "winRate": 0.5159,
           "rank": 3
         }
       ],
@@ -4273,14 +4273,14 @@
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0571,
-          "winRate": 0.5469,
+          "pickRate": 0.0572,
+          "winRate": 0.5473,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0463,
-          "winRate": 0.5571,
+          "winRate": 0.5572,
           "rank": 2
         },
         {
@@ -4297,60 +4297,28 @@
       ]
     },
     {
-      "championId": 233,
-      "rank": 135,
-      "rankChange": "未变化",
-      "winRate": 0.4896,
-      "pickRate": 0.022,
-      "topPartners": [
-        {
-          "championId": 4,
-          "pickRate": 0.05,
-          "winRate": 0.561,
-          "rank": 1
-        },
-        {
-          "championId": 17,
-          "pickRate": 0.0521,
-          "winRate": 0.5483,
-          "rank": 2
-        },
-        {
-          "championId": 223,
-          "pickRate": 0.0492,
-          "winRate": 0.5334,
-          "rank": 3
-        }
-      ],
-      "items": [
-        3131,
-        1058,
-        3078
-      ]
-    },
-    {
       "championId": 420,
-      "rank": 136,
-      "rankChange": "未变化",
+      "rank": 135,
+      "rankChange": "上升1位",
       "winRate": 0.476,
-      "pickRate": 0.0369,
+      "pickRate": 0.0371,
       "topPartners": [
         {
           "championId": 17,
-          "pickRate": 0.0544,
-          "winRate": 0.5167,
+          "pickRate": 0.0545,
+          "winRate": 0.5169,
           "rank": 1
         },
         {
           "championId": 223,
           "pickRate": 0.0508,
-          "winRate": 0.5225,
+          "winRate": 0.5224,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0448,
-          "winRate": 0.5465,
+          "winRate": 0.5463,
           "rank": 3
         }
       ],
@@ -4361,28 +4329,60 @@
       ]
     },
     {
+      "championId": 233,
+      "rank": 136,
+      "rankChange": "下降1位",
+      "winRate": 0.4898,
+      "pickRate": 0.022,
+      "topPartners": [
+        {
+          "championId": 4,
+          "pickRate": 0.0499,
+          "winRate": 0.5611,
+          "rank": 1
+        },
+        {
+          "championId": 17,
+          "pickRate": 0.052,
+          "winRate": 0.5486,
+          "rank": 2
+        },
+        {
+          "championId": 223,
+          "pickRate": 0.0492,
+          "winRate": 0.5332,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3131,
+        1058,
+        3078
+      ]
+    },
+    {
       "championId": 117,
       "rank": 137,
       "rankChange": "未变化",
-      "winRate": 0.4916,
+      "winRate": 0.4917,
       "pickRate": 0.0159,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0497,
-          "winRate": 0.5959,
+          "winRate": 0.5962,
           "rank": 1
         },
         {
           "championId": 236,
           "pickRate": 0.0644,
-          "winRate": 0.5376,
+          "winRate": 0.5377,
           "rank": 2
         },
         {
           "championId": 223,
           "pickRate": 0.0529,
-          "winRate": 0.5397,
+          "winRate": 0.5399,
           "rank": 3
         }
       ],
@@ -4396,25 +4396,25 @@
       "championId": 127,
       "rank": 138,
       "rankChange": "未变化",
-      "winRate": 0.4782,
-      "pickRate": 0.0311,
+      "winRate": 0.4784,
+      "pickRate": 0.0308,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0517,
-          "winRate": 0.5379,
+          "winRate": 0.5385,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0472,
-          "winRate": 0.5799,
+          "winRate": 0.5801,
           "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0581,
-          "winRate": 0.5224,
+          "winRate": 0.5222,
           "rank": 3
         }
       ],
@@ -4428,7 +4428,7 @@
       "championId": 9,
       "rank": 139,
       "rankChange": "未变化",
-      "winRate": 0.4687,
+      "winRate": 0.4688,
       "pickRate": 0.0376,
       "topPartners": [
         {
@@ -4440,13 +4440,13 @@
         {
           "championId": 157,
           "pickRate": 0.046,
-          "winRate": 0.5717,
+          "winRate": 0.5718,
           "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0559,
-          "winRate": 0.5086,
+          "winRate": 0.5092,
           "rank": 3
         }
       ],
@@ -4461,24 +4461,24 @@
       "rank": 140,
       "rankChange": "未变化",
       "winRate": 0.4773,
-      "pickRate": 0.0308,
+      "pickRate": 0.031,
       "topPartners": [
+        {
+          "championId": 17,
+          "pickRate": 0.0559,
+          "winRate": 0.5263,
+          "rank": 1
+        },
         {
           "championId": 4,
           "pickRate": 0.0496,
           "winRate": 0.5598,
-          "rank": 1
-        },
-        {
-          "championId": 17,
-          "pickRate": 0.0558,
-          "winRate": 0.5265,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0435,
-          "winRate": 0.5644,
+          "winRate": 0.5636,
           "rank": 3
         }
       ],
@@ -4492,25 +4492,25 @@
       "championId": 268,
       "rank": 141,
       "rankChange": "未变化",
-      "winRate": 0.4803,
+      "winRate": 0.4804,
       "pickRate": 0.0237,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0549,
-          "winRate": 0.5423,
+          "pickRate": 0.0548,
+          "winRate": 0.5424,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0486,
-          "winRate": 0.5813,
+          "winRate": 0.5809,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0429,
-          "winRate": 0.539,
+          "winRate": 0.5391,
           "rank": 3
         }
       ],
@@ -4521,10 +4521,42 @@
       ]
     },
     {
-      "championId": 164,
+      "championId": 131,
       "rank": 142,
-      "rankChange": "未变化",
-      "winRate": 0.4796,
+      "rankChange": "上升1位",
+      "winRate": 0.4701,
+      "pickRate": 0.0329,
+      "topPartners": [
+        {
+          "championId": 157,
+          "pickRate": 0.0518,
+          "winRate": 0.5644,
+          "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0446,
+          "winRate": 0.5363,
+          "rank": 2
+        },
+        {
+          "championId": 236,
+          "pickRate": 0.0564,
+          "winRate": 0.5032,
+          "rank": 3
+        }
+      ],
+      "items": [
+        2132,
+        1029,
+        1129
+      ]
+    },
+    {
+      "championId": 164,
+      "rank": 143,
+      "rankChange": "下降1位",
+      "winRate": 0.4794,
       "pickRate": 0.0237,
       "topPartners": [
         {
@@ -4536,13 +4568,13 @@
         {
           "championId": 17,
           "pickRate": 0.0548,
-          "winRate": 0.5198,
+          "winRate": 0.5197,
           "rank": 2
         },
         {
           "championId": 157,
-          "pickRate": 0.0422,
-          "winRate": 0.5715,
+          "pickRate": 0.0423,
+          "winRate": 0.571,
           "rank": 3
         }
       ],
@@ -4553,124 +4585,60 @@
       ]
     },
     {
-      "championId": 131,
-      "rank": 143,
-      "rankChange": "未变化",
-      "winRate": 0.4702,
-      "pickRate": 0.0328,
-      "topPartners": [
-        {
-          "championId": 157,
-          "pickRate": 0.0518,
-          "winRate": 0.564,
-          "rank": 1
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0446,
-          "winRate": 0.5368,
-          "rank": 2
-        },
-        {
-          "championId": 236,
-          "pickRate": 0.0564,
-          "winRate": 0.5028,
-          "rank": 3
-        }
-      ],
-      "items": [
-        2132,
-        1029,
-        1129
-      ]
-    },
-    {
       "championId": 421,
       "rank": 144,
       "rankChange": "未变化",
-      "winRate": 0.4902,
-      "pickRate": 0.0076,
+      "winRate": 0.4905,
+      "pickRate": 0.0075,
       "topPartners": [
         {
           "championId": 4,
-          "pickRate": 0.0466,
-          "winRate": 0.5699,
+          "pickRate": 0.0467,
+          "winRate": 0.5696,
           "rank": 1
         },
         {
           "championId": 236,
           "pickRate": 0.0548,
-          "winRate": 0.5352,
+          "winRate": 0.5357,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0442,
-          "winRate": 0.5894,
+          "winRate": 0.5896,
           "rank": 3
         }
       ],
       "items": [
         1353,
-        1041,
-        1152
-      ]
-    },
-    {
-      "championId": 58,
-      "rank": 145,
-      "rankChange": "未变化",
-      "winRate": 0.4575,
-      "pickRate": 0.037,
-      "topPartners": [
-        {
-          "championId": 4,
-          "pickRate": 0.046,
-          "winRate": 0.5276,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0419,
-          "winRate": 0.538,
-          "rank": 2
-        },
-        {
-          "championId": 17,
-          "pickRate": 0.0545,
-          "winRate": 0.495,
-          "rank": 3
-        }
-      ],
-      "items": [
-        3088,
-        1214,
-        1029
+        1152,
+        1041
       ]
     },
     {
       "championId": 805,
-      "rank": 146,
-      "rankChange": "未变化",
+      "rank": 145,
+      "rankChange": "上升1位",
       "winRate": 0.4615,
-      "pickRate": 0.035,
+      "pickRate": 0.0353,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0469,
-          "winRate": 0.5634,
+          "winRate": 0.5631,
           "rank": 1
         },
         {
           "championId": 223,
           "pickRate": 0.0542,
-          "winRate": 0.5047,
+          "winRate": 0.505,
           "rank": 2
         },
         {
           "championId": 4,
-          "pickRate": 0.0469,
-          "winRate": 0.5338,
+          "pickRate": 0.0468,
+          "winRate": 0.5335,
           "rank": 3
         }
       ],
@@ -4682,10 +4650,10 @@
     },
     {
       "championId": 254,
-      "rank": 147,
+      "rank": 146,
       "rankChange": "上升1位",
-      "winRate": 0.4727,
-      "pickRate": 0.0299,
+      "winRate": 0.4726,
+      "pickRate": 0.0301,
       "topPartners": [
         {
           "championId": 17,
@@ -4701,8 +4669,8 @@
         },
         {
           "championId": 157,
-          "pickRate": 0.0438,
-          "winRate": 0.5585,
+          "pickRate": 0.0439,
+          "winRate": 0.5581,
           "rank": 3
         }
       ],
@@ -4713,43 +4681,75 @@
       ]
     },
     {
+      "championId": 58,
+      "rank": 147,
+      "rankChange": "下降2位",
+      "winRate": 0.4577,
+      "pickRate": 0.0369,
+      "topPartners": [
+        {
+          "championId": 4,
+          "pickRate": 0.046,
+          "winRate": 0.5277,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0419,
+          "winRate": 0.5383,
+          "rank": 2
+        },
+        {
+          "championId": 17,
+          "pickRate": 0.0544,
+          "winRate": 0.4954,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3088,
+        1214,
+        1029
+      ]
+    },
+    {
       "championId": 201,
       "rank": 148,
-      "rankChange": "下降1位",
+      "rankChange": "未变化",
       "winRate": 0.4814,
       "pickRate": 0.0164,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0473,
-          "winRate": 0.5797,
+          "winRate": 0.58,
           "rank": 1
         },
         {
           "championId": 236,
           "pickRate": 0.0676,
-          "winRate": 0.5204,
+          "winRate": 0.5205,
           "rank": 2
         },
         {
           "championId": 4,
-          "pickRate": 0.0461,
-          "winRate": 0.5467,
+          "pickRate": 0.0462,
+          "winRate": 0.5473,
           "rank": 3
         }
       ],
       "items": [
         1353,
         3049,
-        1152
+        3263
       ]
     },
     {
       "championId": 142,
       "rank": 149,
       "rankChange": "未变化",
-      "winRate": 0.4779,
-      "pickRate": 0.024,
+      "winRate": 0.4775,
+      "pickRate": 0.0242,
       "topPartners": [
         {
           "championId": 223,
@@ -4760,13 +4760,13 @@
         {
           "championId": 157,
           "pickRate": 0.0469,
-          "winRate": 0.5865,
+          "winRate": 0.587,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0446,
-          "winRate": 0.5425,
+          "winRate": 0.5422,
           "rank": 3
         }
       ],
@@ -4781,24 +4781,24 @@
       "rank": 150,
       "rankChange": "未变化",
       "winRate": 0.4549,
-      "pickRate": 0.036,
+      "pickRate": 0.0357,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0547,
-          "winRate": 0.5074,
+          "winRate": 0.5076,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0472,
-          "winRate": 0.5286,
+          "pickRate": 0.0473,
+          "winRate": 0.5291,
           "rank": 2
         },
         {
           "championId": 157,
-          "pickRate": 0.044,
-          "winRate": 0.5431,
+          "pickRate": 0.0441,
+          "winRate": 0.543,
           "rank": 3
         }
       ],
@@ -4812,19 +4812,19 @@
       "championId": 6,
       "rank": 151,
       "rankChange": "未变化",
-      "winRate": 0.4553,
-      "pickRate": 0.0356,
+      "winRate": 0.4552,
+      "pickRate": 0.0354,
       "topPartners": [
         {
-          "championId": 4,
-          "pickRate": 0.0444,
-          "winRate": 0.5257,
+          "championId": 17,
+          "pickRate": 0.0542,
+          "winRate": 0.4924,
           "rank": 1
         },
         {
-          "championId": 17,
-          "pickRate": 0.0543,
-          "winRate": 0.4924,
+          "championId": 4,
+          "pickRate": 0.0444,
+          "winRate": 0.5256,
           "rank": 2
         },
         {
@@ -4844,57 +4844,57 @@
       "championId": 203,
       "rank": 152,
       "rankChange": "未变化",
-      "winRate": 0.47,
-      "pickRate": 0.0279,
+      "winRate": 0.4699,
+      "pickRate": 0.0278,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0568,
-          "winRate": 0.5242,
+          "winRate": 0.524,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0466,
+          "pickRate": 0.0467,
           "winRate": 0.54,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0434,
-          "winRate": 0.5506,
+          "winRate": 0.551,
           "rank": 3
         }
       ],
       "items": [
         1071,
-        3131,
-        1225
+        1336,
+        3131
       ]
     },
     {
       "championId": 150,
       "rank": 153,
       "rankChange": "未变化",
-      "winRate": 0.4642,
-      "pickRate": 0.0284,
+      "winRate": 0.4641,
+      "pickRate": 0.0285,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0519,
-          "winRate": 0.5113,
+          "pickRate": 0.052,
+          "winRate": 0.511,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0467,
-          "winRate": 0.5364,
+          "winRate": 0.5362,
           "rank": 2
         },
         {
           "championId": 157,
-          "pickRate": 0.0445,
-          "winRate": 0.5583,
+          "pickRate": 0.0446,
+          "winRate": 0.5585,
           "rank": 3
         }
       ],
@@ -4908,25 +4908,25 @@
       "championId": 133,
       "rank": 154,
       "rankChange": "未变化",
-      "winRate": 0.4645,
-      "pickRate": 0.0262,
+      "winRate": 0.4646,
+      "pickRate": 0.0259,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0544,
-          "winRate": 0.5162,
+          "winRate": 0.5164,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0447,
-          "winRate": 0.5339,
+          "pickRate": 0.0448,
+          "winRate": 0.5344,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0431,
-          "winRate": 0.5481,
+          "winRate": 0.5486,
           "rank": 3
         }
       ],
@@ -4937,60 +4937,28 @@
       ]
     },
     {
-      "championId": 60,
-      "rank": 155,
-      "rankChange": "未变化",
-      "winRate": 0.4783,
-      "pickRate": 0.0106,
-      "topPartners": [
-        {
-          "championId": 236,
-          "pickRate": 0.0587,
-          "winRate": 0.5191,
-          "rank": 1
-        },
-        {
-          "championId": 223,
-          "pickRate": 0.0501,
-          "winRate": 0.5249,
-          "rank": 2
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0461,
-          "winRate": 0.5819,
-          "rank": 3
-        }
-      ],
-      "items": [
-        3150,
-        2132,
-        1205
-      ]
-    },
-    {
       "championId": 432,
-      "rank": 156,
-      "rankChange": "未变化",
-      "winRate": 0.4777,
-      "pickRate": 0.0114,
+      "rank": 155,
+      "rankChange": "上升1位",
+      "winRate": 0.4779,
+      "pickRate": 0.0115,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0539,
-          "winRate": 0.5406,
+          "winRate": 0.5417,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0453,
-          "winRate": 0.5803,
+          "winRate": 0.5807,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0449,
-          "winRate": 0.5388,
+          "winRate": 0.539,
           "rank": 3
         }
       ],
@@ -5001,176 +4969,208 @@
       ]
     },
     {
+      "championId": 60,
+      "rank": 156,
+      "rankChange": "下降1位",
+      "winRate": 0.4783,
+      "pickRate": 0.0106,
+      "topPartners": [
+        {
+          "championId": 236,
+          "pickRate": 0.0588,
+          "winRate": 0.5191,
+          "rank": 1
+        },
+        {
+          "championId": 223,
+          "pickRate": 0.0502,
+          "winRate": 0.5255,
+          "rank": 2
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0461,
+          "winRate": 0.5826,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3150,
+        2132,
+        1205
+      ]
+    },
+    {
       "championId": 72,
       "rank": 157,
-      "rankChange": "上升1位",
+      "rankChange": "未变化",
       "winRate": 0.47,
-      "pickRate": 0.021,
+      "pickRate": 0.0211,
       "topPartners": [
         {
           "championId": 4,
-          "pickRate": 0.0474,
+          "pickRate": 0.0475,
           "winRate": 0.5428,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0447,
-          "winRate": 0.5592,
+          "winRate": 0.5586,
           "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0577,
-          "winRate": 0.5052,
+          "winRate": 0.5049,
           "rank": 3
         }
       ],
       "items": [
         1353,
-        1041,
-        3049
+        3049,
+        1041
       ]
     },
     {
       "championId": 950,
       "rank": 158,
-      "rankChange": "下降1位",
+      "rankChange": "未变化",
       "winRate": 0.4536,
-      "pickRate": 0.03,
+      "pickRate": 0.0298,
       "topPartners": [
         {
           "championId": 17,
           "pickRate": 0.0553,
-          "winRate": 0.5007,
+          "winRate": 0.5008,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0484,
-          "winRate": 0.5359,
+          "winRate": 0.5362,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0419,
-          "winRate": 0.5362,
+          "winRate": 0.5366,
           "rank": 3
         }
       ],
       "items": [
-        1104,
         1007,
-        1048
+        1048,
+        2083
       ]
     },
     {
       "championId": 2,
       "rank": 159,
       "rankChange": "未变化",
-      "winRate": 0.4728,
+      "winRate": 0.4727,
       "pickRate": 0.0174,
       "topPartners": [
         {
           "championId": 17,
           "pickRate": 0.0528,
-          "winRate": 0.5146,
+          "winRate": 0.5147,
           "rank": 1
         },
         {
           "championId": 4,
-          "pickRate": 0.0454,
-          "winRate": 0.547,
+          "pickRate": 0.0455,
+          "winRate": 0.5468,
           "rank": 2
         },
         {
           "championId": 223,
           "pickRate": 0.0507,
-          "winRate": 0.5104,
+          "winRate": 0.51,
           "rank": 3
         }
       ],
       "items": [
         3131,
         2096,
-        3078
+        2157
       ]
     },
     {
       "championId": 20,
       "rank": 160,
-      "rankChange": "上升2位",
-      "winRate": 0.4558,
-      "pickRate": 0.027,
+      "rankChange": "未变化",
+      "winRate": 0.4557,
+      "pickRate": 0.0271,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0463,
-          "winRate": 0.5546,
+          "winRate": 0.555,
           "rank": 1
-        },
-        {
-          "championId": 236,
-          "pickRate": 0.0569,
-          "winRate": 0.4932,
-          "rank": 2
         },
         {
           "championId": 223,
           "pickRate": 0.0495,
-          "winRate": 0.4994,
+          "winRate": 0.4996,
+          "rank": 2
+        },
+        {
+          "championId": 236,
+          "pickRate": 0.0568,
+          "winRate": 0.4931,
           "rank": 3
         }
       ],
       "items": [
         3150,
-        1353,
-        1238
+        2077,
+        1048
       ]
     },
     {
       "championId": 497,
       "rank": 161,
-      "rankChange": "下降1位",
-      "winRate": 0.4769,
-      "pickRate": 0.0096,
+      "rankChange": "未变化",
+      "winRate": 0.4765,
+      "pickRate": 0.0098,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0553,
-          "winRate": 0.5867,
+          "winRate": 0.5865,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0462,
-          "winRate": 0.5477,
+          "winRate": 0.5467,
           "rank": 2
         },
         {
           "championId": 236,
-          "pickRate": 0.0614,
-          "winRate": 0.5157,
+          "pickRate": 0.0613,
+          "winRate": 0.5156,
           "rank": 3
         }
       ],
       "items": [
         1353,
         2077,
-        3049
+        1013
       ]
     },
     {
       "championId": 84,
       "rank": 162,
-      "rankChange": "下降1位",
-      "winRate": 0.4409,
-      "pickRate": 0.0304,
+      "rankChange": "未变化",
+      "winRate": 0.4408,
+      "pickRate": 0.0305,
       "topPartners": [
         {
           "championId": 4,
-          "pickRate": 0.0452,
-          "winRate": 0.5124,
+          "pickRate": 0.0453,
+          "winRate": 0.5123,
           "rank": 1
         },
         {
@@ -5182,7 +5182,7 @@
         {
           "championId": 223,
           "pickRate": 0.052,
-          "winRate": 0.4835,
+          "winRate": 0.4836,
           "rank": 3
         }
       ],
@@ -5193,22 +5193,54 @@
       ]
     },
     {
-      "championId": 34,
+      "championId": 518,
       "rank": 163,
-      "rankChange": "未变化",
-      "winRate": 0.4443,
-      "pickRate": 0.0294,
+      "rankChange": "上升1位",
+      "winRate": 0.4645,
+      "pickRate": 0.0207,
+      "topPartners": [
+        {
+          "championId": 223,
+          "pickRate": 0.0531,
+          "winRate": 0.5318,
+          "rank": 1
+        },
+        {
+          "championId": 157,
+          "pickRate": 0.0501,
+          "winRate": 0.574,
+          "rank": 2
+        },
+        {
+          "championId": 236,
+          "pickRate": 0.0575,
+          "winRate": 0.5018,
+          "rank": 3
+        }
+      ],
+      "items": [
+        3150,
+        1068,
+        3086
+      ]
+    },
+    {
+      "championId": 34,
+      "rank": 164,
+      "rankChange": "下降1位",
+      "winRate": 0.4444,
+      "pickRate": 0.0292,
       "topPartners": [
         {
           "championId": 223,
           "pickRate": 0.0515,
-          "winRate": 0.518,
+          "winRate": 0.5183,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0453,
-          "winRate": 0.5514,
+          "winRate": 0.5519,
           "rank": 2
         },
         {
@@ -5225,38 +5257,6 @@
       ]
     },
     {
-      "championId": 518,
-      "rank": 164,
-      "rankChange": "未变化",
-      "winRate": 0.4645,
-      "pickRate": 0.0207,
-      "topPartners": [
-        {
-          "championId": 223,
-          "pickRate": 0.0531,
-          "winRate": 0.5318,
-          "rank": 1
-        },
-        {
-          "championId": 157,
-          "pickRate": 0.0501,
-          "winRate": 0.5735,
-          "rank": 2
-        },
-        {
-          "championId": 236,
-          "pickRate": 0.0574,
-          "winRate": 0.502,
-          "rank": 3
-        }
-      ],
-      "items": [
-        3150,
-        1068,
-        3086
-      ]
-    },
-    {
       "championId": 7,
       "rank": 165,
       "rankChange": "未变化",
@@ -5266,51 +5266,51 @@
         {
           "championId": 223,
           "pickRate": 0.0519,
-          "winRate": 0.4926,
+          "winRate": 0.4927,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0458,
-          "winRate": 0.5471,
+          "winRate": 0.547,
           "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0579,
-          "winRate": 0.4746,
+          "winRate": 0.4742,
           "rank": 3
         }
       ],
       "items": [
         3150,
         1030,
-        1048
+        2132
       ]
     },
     {
       "championId": 221,
       "rank": 166,
       "rankChange": "未变化",
-      "winRate": 0.4661,
-      "pickRate": 0.0195,
+      "winRate": 0.4657,
+      "pickRate": 0.0198,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0574,
-          "winRate": 0.5342,
+          "pickRate": 0.0573,
+          "winRate": 0.5341,
           "rank": 1
         },
         {
           "championId": 4,
           "pickRate": 0.0466,
-          "winRate": 0.5341,
+          "winRate": 0.5337,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0436,
-          "winRate": 0.5475,
+          "winRate": 0.5473,
           "rank": 3
         }
       ],
@@ -5324,25 +5324,25 @@
       "championId": 28,
       "rank": 167,
       "rankChange": "未变化",
-      "winRate": 0.4735,
+      "winRate": 0.4738,
       "pickRate": 0.0088,
       "topPartners": [
         {
           "championId": 157,
-          "pickRate": 0.0459,
-          "winRate": 0.5725,
+          "pickRate": 0.046,
+          "winRate": 0.5735,
           "rank": 1
         },
         {
           "championId": 236,
-          "pickRate": 0.0583,
-          "winRate": 0.5106,
+          "pickRate": 0.0584,
+          "winRate": 0.5108,
           "rank": 2
         },
         {
           "championId": 223,
-          "pickRate": 0.0511,
-          "winRate": 0.5154,
+          "pickRate": 0.051,
+          "winRate": 0.5155,
           "rank": 3
         }
       ],
@@ -5356,25 +5356,25 @@
       "championId": 85,
       "rank": 168,
       "rankChange": "未变化",
-      "winRate": 0.4479,
-      "pickRate": 0.0263,
+      "winRate": 0.4481,
+      "pickRate": 0.0261,
       "topPartners": [
         {
           "championId": 157,
           "pickRate": 0.0452,
-          "winRate": 0.5537,
+          "winRate": 0.5541,
           "rank": 1
         },
         {
           "championId": 223,
           "pickRate": 0.0497,
-          "winRate": 0.5041,
+          "winRate": 0.5044,
           "rank": 2
         },
         {
           "championId": 5,
-          "pickRate": 0.0424,
-          "winRate": 0.5071,
+          "pickRate": 0.0423,
+          "winRate": 0.5069,
           "rank": 3
         }
       ],
@@ -5393,20 +5393,20 @@
       "topPartners": [
         {
           "championId": 157,
-          "pickRate": 0.0476,
-          "winRate": 0.5617,
+          "pickRate": 0.0477,
+          "winRate": 0.5613,
           "rank": 1
+        },
+        {
+          "championId": 4,
+          "pickRate": 0.0449,
+          "winRate": 0.5207,
+          "rank": 2
         },
         {
           "championId": 236,
           "pickRate": 0.0559,
-          "winRate": 0.4933,
-          "rank": 2
-        },
-        {
-          "championId": 4,
-          "pickRate": 0.0448,
-          "winRate": 0.5204,
+          "winRate": 0.4934,
           "rank": 3
         }
       ],
@@ -5420,25 +5420,25 @@
       "championId": 69,
       "rank": 170,
       "rankChange": "未变化",
-      "winRate": 0.4557,
-      "pickRate": 0.0203,
+      "winRate": 0.4556,
+      "pickRate": 0.0205,
       "topPartners": [
         {
           "championId": 223,
-          "pickRate": 0.0541,
-          "winRate": 0.5199,
+          "pickRate": 0.054,
+          "winRate": 0.5196,
           "rank": 1
         },
         {
           "championId": 157,
-          "pickRate": 0.0457,
-          "winRate": 0.5599,
+          "pickRate": 0.0458,
+          "winRate": 0.5594,
           "rank": 2
         },
         {
           "championId": 5,
-          "pickRate": 0.0436,
-          "winRate": 0.5147,
+          "pickRate": 0.0435,
+          "winRate": 0.5151,
           "rank": 3
         }
       ],
@@ -5452,25 +5452,25 @@
       "championId": 33,
       "rank": 171,
       "rankChange": "未变化",
-      "winRate": 0.4543,
-      "pickRate": 0.0209,
+      "winRate": 0.4544,
+      "pickRate": 0.0207,
       "topPartners": [
         {
           "championId": 236,
-          "pickRate": 0.057,
-          "winRate": 0.4941,
+          "pickRate": 0.0569,
+          "winRate": 0.4942,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0435,
-          "winRate": 0.5414,
+          "winRate": 0.5416,
           "rank": 2
         },
         {
           "championId": 4,
           "pickRate": 0.0437,
-          "winRate": 0.5218,
+          "winRate": 0.522,
           "rank": 3
         }
       ],
@@ -5484,25 +5484,25 @@
       "championId": 897,
       "rank": 172,
       "rankChange": "未变化",
-      "winRate": 0.4487,
+      "winRate": 0.4486,
       "pickRate": 0.0182,
       "topPartners": [
         {
           "championId": 4,
           "pickRate": 0.0467,
-          "winRate": 0.5258,
+          "winRate": 0.526,
           "rank": 1
         },
         {
           "championId": 157,
           "pickRate": 0.0426,
-          "winRate": 0.5358,
+          "winRate": 0.5363,
           "rank": 2
         },
         {
           "championId": 17,
-          "pickRate": 0.0539,
-          "winRate": 0.4858,
+          "pickRate": 0.0538,
+          "winRate": 0.4864,
           "rank": 3
         }
       ],
@@ -5516,25 +5516,25 @@
       "championId": 83,
       "rank": 173,
       "rankChange": "未变化",
-      "winRate": 0.4505,
-      "pickRate": 0.0083,
+      "winRate": 0.4503,
+      "pickRate": 0.0084,
       "topPartners": [
         {
           "championId": 4,
-          "pickRate": 0.0439,
-          "winRate": 0.5224,
+          "pickRate": 0.0438,
+          "winRate": 0.5218,
           "rank": 1
         },
         {
           "championId": 223,
-          "pickRate": 0.0488,
-          "winRate": 0.4926,
+          "pickRate": 0.0487,
+          "winRate": 0.4922,
           "rank": 2
         },
         {
           "championId": 157,
           "pickRate": 0.0419,
-          "winRate": 0.5375,
+          "winRate": 0.5363,
           "rank": 3
         }
       ],
